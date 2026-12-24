@@ -1,0 +1,13 @@
+{
+  "name": "awesome-x402-apis",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Delivery-verified directory of pay-per-call x402 APIs for AI agents, generated from the x402search index.",
+  "license": "MIT",
+  "scripts": {
+    "generate": "node scripts/generate-readme.mjs",
+    "check": "node scripts/generate-readme.mjs --check",
+    "test": "node --test test/*.test.mjs"
+  }
+}

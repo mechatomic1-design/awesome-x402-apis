@@ -1,0 +1,47 @@
+# Scheduled refresh of the bundled verified index + README.
+# Ready to enable: add a repository variable X402SEARCH_INDEX_URL if the index host changes.
+name: Refresh awesome-x402-apis
+
+on:
+  schedule:
+    - cron: "17 9 * * *" # daily 09:17 UTC
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/**"
+      - "data/**"
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch latest verified index (free, read-only)
+        env:
+          INDEX_URL: ${{ vars.X402SEARCH_INDEX_URL || 'https://x402search-staging.mechatomic1.workers.dev/api/v1/index' }}
+        run: |
+          curl -fsSL "$INDEX_URL" -o data/verified-index.new.json
+          node -e "const j=require('./data/verified-index.new.json'); if(!Array.isArray(j.endpoints)||j.endpoints.length<1) throw new Error('bad index')"
+          mv data/verified-index.new.json data/verified-index.json
+          # Privacy: strip email addresses from third-party descriptions before committing the snapshot.
+          node -e "const fs=require('fs');const p='data/verified-index.json';const o=fs.readFileSync(p,'utf8').replace(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}/g,'[contact email removed]');JSON.parse(o);fs.writeFileSync(p,o)"
+      - name: Regenerate README
+        env:
+          X402_INDEX_PATH: data/verified-index.json
+        run: node scripts/generate-readme.mjs
+      - name: Test
+        run: node --test test/
+      - name: Commit if changed
+        run: |
+          if git diff --quiet; then echo "No changes"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md data/verified-index.json
+          git commit -m "Refresh verified x402 index and README"
+          git push
