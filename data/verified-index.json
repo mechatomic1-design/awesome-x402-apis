@@ -101821,6 +101821,600 @@
         "x402"
       ],
       "slug": "overload-studio-agentic-commerce-data-api-post-quantum-tls-check-0-02"
+    },
+    {
+      "id": "os-agent-data-api:/api/v1/corporate/filings?ticker=NVDA",
+      "name": "Overload Studio Agentic Commerce Data API — Global Corporate Financials, 8-K/6-K Events, Reserve Filings & Insider Trades ($0.03)",
+      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/corporate/filings?ticker=NVDA",
+      "description": "Global corporate financials, 8-K/6-K events, reserve filings and insider trades: SEC EDGAR company intelligence for agents: latest XBRL financials (revenue, net income, operating cash flow, cash, total debt, diluted EPS; US-GAAP and IFRS 20-F/40-F filers), recent 10-K/10-Q/20-F/40-F reports, 8-K and 6-K material events with item labels, Form 3/4/5 insider filings and Form 144 notices, energy and mining reserve-disclosure filings, plus GLEIF global legal-entity identity (including non-US companies). Query by ticker, CIK, company name or LEI, e.g. ?ticker=NVDA. Free catalog: /api/v1/corporate/catalog. Official, free, public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: Coinbase CDP USDC on Base + PayAI USDC (Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "category": "Finance & Markets",
+      "listed_by": "PayAI",
+      "listed_method": "GET",
+      "own_service": true,
+      "featured": true,
+      "own_paid": true,
+      "probe_method": "GET",
+      "payment_sent": false,
+      "http_status": 402,
+      "content_type": "application/json; charset=utf-8",
+      "latency_ms": 1090,
+      "verified_402": true,
+      "verified_at": "2026-12-29T23:02:17.724351Z",
+      "x402_version": 2,
+      "parse_source": "PAYMENT-REQUIRED header",
+      "price_usdc": 0.03,
+      "networks": [
+        "eip155:8453",
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+        "eip155:137",
+        "eip155:42161",
+        "eip155:43114",
+        "eip155:56",
+        "xrpl:0",
+        "stellar:pubnet"
+      ],
+      "schemes": [
+        "exact"
+      ],
+      "advertised_rails": [
+        "coinbase_cdp",
+        "payai",
+        "xrpl_t54",
+        "stellar_oz"
+      ],
+      "facilitator": "PayAI",
+      "note": null,
+      "compatible_wallets": [
+        "privy",
+        "binance-baw",
+        "ows",
+        "coinbase",
+        "stellar-oz"
+      ],
+      "protocols": [
+        "x402"
+      ],
+      "slug": "overload-studio-agentic-commerce-data-api-global-corporate-financials-8-k-6-k-events-reserve"
+    },
+    {
+      "id": "os-agent-data-api:/api/v1/pharma/safety?query=semaglutide",
+      "name": "Overload Studio Agentic Commerce Data API — Global Clinical Trials & FDA/Health Canada Drug & Device Recalls ($0.02)",
+      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/pharma/safety?query=semaglutide",
+      "description": "Global clinical trials and FDA/Health Canada drug and device recalls: US FDA drug and device recalls (Class I/II/III), Health Canada drug and device recalls and safety alerts, FDA drug shortages, and ClinicalTrials.gov studies across 220+ countries with NCT ID, status, phase, sponsor, conditions, interventions, countries and primary completion date. Optional query, drug, condition, sponsor, country, focus and limit, e.g. ?query=semaglutide; no term returns recent recalls. Free catalog: /api/v1/pharma/catalog. Official, free, public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: Coinbase CDP USDC on Base + PayAI USDC (Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "category": "Public & Gov Data",
+      "listed_by": "PayAI",
+      "listed_method": "GET",
+      "own_service": true,
+      "featured": true,
+      "own_paid": true,
+      "probe_method": "GET",
+      "payment_sent": false,
+      "http_status": 402,
+      "content_type": "application/json; charset=utf-8",
+      "latency_ms": 628,
+      "verified_402": true,
+      "verified_at": "2026-12-29T23:02:17.724351Z",
+      "x402_version": 2,
+      "parse_source": "PAYMENT-REQUIRED header",
+      "price_usdc": 0.02,
+      "networks": [
+        "eip155:8453",
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+        "eip155:137",
+        "eip155:42161",
+        "eip155:43114",
+        "eip155:56",
+        "xrpl:0",
+        "stellar:pubnet"
+      ],
+      "schemes": [
+        "exact"
+      ],
+      "advertised_rails": [
+        "coinbase_cdp",
+        "payai",
+        "xrpl_t54",
+        "stellar_oz"
+      ],
+      "facilitator": "PayAI",
+      "note": null,
+      "compatible_wallets": [
+        "privy",
+        "binance-baw",
+        "ows",
+        "coinbase",
+        "stellar-oz"
+      ],
+      "protocols": [
+        "x402"
+      ],
+      "slug": "overload-studio-agentic-commerce-data-api-global-clinical-trials-and-fda-health-canada-drug-and"
+    },
+    {
+      "id": "pw-agent-data-api:/api/v1/vehicles/recalls?make=FORD&model=F-150&year=2024",
+      "name": "Overload Studio Physical-World Agent Data API — Vehicle & Heavy-Truck Recalls & Safety ($0.02)",
+      "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/vehicles/recalls?make=FORD&model=F-150&year=2024",
+      "description": "Vehicle and heavy-truck recalls and safety intelligence from official sources: NHTSA recalls (campaign, component, hazard, remedy, park-it / park-outside flags), NHTSA owner-complaint aggregates (counts, crash, fire, injury and death counts, top components), NHTSA NCAP star safety ratings, and Transport Canada safety recalls with details. Query by make/model/year (default FORD F-150 2024) or by optional 17-character VIN decoded through NHTSA vPIC. Free catalog: /api/v1/vehicles/catalog. Official, free, public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: Coinbase CDP USDC on Base + PayAI USDC (Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "category": "Travel & Mobility",
+      "listed_by": "PayAI",
+      "listed_method": "GET",
+      "own_service": true,
+      "featured": true,
+      "own_paid": true,
+      "probe_method": "GET",
+      "payment_sent": false,
+      "http_status": 402,
+      "content_type": "application/json; charset=utf-8",
+      "latency_ms": 646,
+      "verified_402": true,
+      "verified_at": "2026-12-29T23:02:17.724351Z",
+      "x402_version": 2,
+      "parse_source": "PAYMENT-REQUIRED header",
+      "price_usdc": 0.02,
+      "networks": [
+        "eip155:8453",
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+        "eip155:137",
+        "eip155:42161",
+        "eip155:43114",
+        "eip155:56",
+        "xrpl:0",
+        "stellar:pubnet"
+      ],
+      "schemes": [
+        "exact"
+      ],
+      "advertised_rails": [
+        "coinbase_cdp",
+        "payai",
+        "xrpl_t54",
+        "stellar_oz"
+      ],
+      "facilitator": "PayAI",
+      "note": null,
+      "compatible_wallets": [
+        "privy",
+        "binance-baw",
+        "ows",
+        "coinbase",
+        "stellar-oz"
+      ],
+      "protocols": [
+        "x402"
+      ],
+      "slug": "overload-studio-physical-world-agent-data-api-vehicle-and-heavy-truck-recalls-and-safety-0-02"
+    },
+    {
+      "id": "pw-agent-data-api:/api/v1/un/global-intel?country=global",
+      "name": "Overload Studio Physical-World Agent Data API — UN Global Crisis, Health & Macro Intelligence ($0.03)",
+      "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/un/global-intel?country=global",
+      "description": "Global and country-level crisis, displacement, health and macro intelligence: GDACS disaster alerts (UN OCHA / European Commission JRC, NASA EONET fallback), UNHCR refugee and displacement statistics, WHO Global Health Observatory indicators (life expectancy, mortality, immunization) and World Bank / UN SDG-aligned macro indicators (GDP growth, inflation, population, government debt, poverty). Optional country (ISO-3 or name, default global), focus (all, crises, displacement, health, macro) and limit. Free catalog: /api/v1/un/catalog. Official, free, public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: Coinbase CDP USDC on Base + PayAI USDC (Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "category": "Public & Gov Data",
+      "listed_by": "PayAI",
+      "listed_method": "GET",
+      "own_service": true,
+      "featured": true,
+      "own_paid": true,
+      "probe_method": "GET",
+      "payment_sent": false,
+      "http_status": 402,
+      "content_type": "application/json; charset=utf-8",
+      "latency_ms": 4972,
+      "verified_402": true,
+      "verified_at": "2026-12-29T23:02:17.724351Z",
+      "x402_version": 2,
+      "parse_source": "PAYMENT-REQUIRED header",
+      "price_usdc": 0.03,
+      "networks": [
+        "eip155:8453",
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+        "eip155:137",
+        "eip155:42161",
+        "eip155:43114",
+        "eip155:56",
+        "xrpl:0",
+        "stellar:pubnet"
+      ],
+      "schemes": [
+        "exact"
+      ],
+      "advertised_rails": [
+        "coinbase_cdp",
+        "payai",
+        "xrpl_t54",
+        "stellar_oz"
+      ],
+      "facilitator": "PayAI",
+      "note": null,
+      "compatible_wallets": [
+        "privy",
+        "binance-baw",
+        "ows",
+        "coinbase",
+        "stellar-oz"
+      ],
+      "protocols": [
+        "x402"
+      ],
+      "slug": "overload-studio-physical-world-agent-data-api-un-global-crisis-health-and-macro-intelligence-0"
+    },
+    {
+      "id": "os-agent-data-api:/api/v1/payments/iso20022-validate?iban=DE89370400440532013000&bic=DEUTDEFF&currency=EUR",
+      "name": "Overload Studio Agentic Commerce Data API — ISO 20022 / FedNow / Cross-Border Payment Validation ($0.02)",
+      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/payments/iso20022-validate?iban=DE89370400440532013000&bic=DEUTDEFF&currency=EUR",
+      "description": "ISO 20022, FedNow and cross-border payment validation: checks ISO 20022 XML payment messages (pacs.008, pain.001, camt.053) for well-formedness and required fields via GET ?xml= or POST body (max 64 KiB, never stored); IBAN checksums (ISO 13616), BIC/SWIFT format (ISO 9362, format only, not SWIFT directory membership), ISO 4217 currency codes, LEI format/checksum with GLEIF lookup or legal-name search, and the Federal Reserve public FedNow participant list by institution name (the public list has no routing numbers). No parameters returns a documented sample validation. Free catalog: /api/v1/payments/catalog. Official, free, public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: Coinbase CDP USDC on Base + PayAI USDC (Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "category": "Finance & Markets",
+      "listed_by": "PayAI",
+      "listed_method": "GET",
+      "own_service": true,
+      "featured": true,
+      "own_paid": true,
+      "probe_method": "GET",
+      "payment_sent": false,
+      "http_status": 402,
+      "content_type": "application/json; charset=utf-8",
+      "latency_ms": 137,
+      "verified_402": true,
+      "verified_at": "2026-12-30T15:30:38.033536Z",
+      "x402_version": 2,
+      "parse_source": "PAYMENT-REQUIRED header",
+      "price_usdc": 0.02,
+      "networks": [
+        "eip155:8453",
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+        "eip155:137",
+        "eip155:42161",
+        "eip155:43114",
+        "eip155:56",
+        "xrpl:0",
+        "stellar:pubnet"
+      ],
+      "schemes": [
+        "exact"
+      ],
+      "advertised_rails": [
+        "coinbase_cdp",
+        "payai",
+        "xrpl_t54",
+        "stellar_oz"
+      ],
+      "facilitator": "PayAI",
+      "note": null,
+      "compatible_wallets": [
+        "privy",
+        "binance-baw",
+        "ows",
+        "coinbase",
+        "stellar-oz"
+      ],
+      "protocols": [
+        "x402"
+      ],
+      "slug": "overload-studio-agentic-commerce-data-api-iso-20022-fednow-cross-border-payment-validation-0-02"
+    },
+    {
+      "id": "pw-agent-data-api:/api/v1/central-banks/global?country=CAN",
+      "name": "Overload Studio Physical-World Agent Data API — Global Central Banks, Official FX & Remittance Corridors ($0.03)",
+      "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/central-banks/global?country=CAN",
+      "description": "Global central banks, official FX and remittance corridors: central bank policy rates and effective exchange rates from the BIS (about 40 central banks), official reference FX rates from the ECB, Bank of Canada Valet, Federal Reserve H.10 (via FRED) and IMF Exchange Rates, plus World Bank remittance cost averages and personal remittances. Optional country (ISO-2, ISO-3 or name, default global), focus (all, policy, fx, eer, remittances), currencies and limit. Free catalog: /api/v1/central-banks/catalog. Official, free, public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: Coinbase CDP USDC on Base + PayAI USDC (Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "category": "Finance & Markets",
+      "listed_by": "PayAI",
+      "listed_method": "GET",
+      "own_service": true,
+      "featured": true,
+      "own_paid": true,
+      "probe_method": "GET",
+      "payment_sent": false,
+      "http_status": 402,
+      "content_type": "application/json; charset=utf-8",
+      "latency_ms": 128,
+      "verified_402": true,
+      "verified_at": "2026-12-30T15:30:38.033536Z",
+      "x402_version": 2,
+      "parse_source": "PAYMENT-REQUIRED header",
+      "price_usdc": 0.03,
+      "networks": [
+        "eip155:8453",
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+        "eip155:137",
+        "eip155:42161",
+        "eip155:43114",
+        "eip155:56",
+        "xrpl:0",
+        "stellar:pubnet"
+      ],
+      "schemes": [
+        "exact"
+      ],
+      "advertised_rails": [
+        "coinbase_cdp",
+        "payai",
+        "xrpl_t54",
+        "stellar_oz"
+      ],
+      "facilitator": "PayAI",
+      "note": null,
+      "compatible_wallets": [
+        "privy",
+        "binance-baw",
+        "ows",
+        "coinbase",
+        "stellar-oz"
+      ],
+      "protocols": [
+        "x402"
+      ],
+      "slug": "overload-studio-physical-world-agent-data-api-global-central-banks-official-fx-and-remittance"
+    },
+    {
+      "id": "pw-agent-data-api:/api/v1/reserves/bullion?country=USA",
+      "name": "Overload Studio Physical-World Agent Data API — Currency in Circulation, Central Bank Reserves & Precious-Metals Mining ($0.03)",
+      "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/reserves/bullion?country=USA",
+      "description": "Currency in circulation, central bank reserves and precious-metals mining: US currency in circulation (Federal Reserve weekly total and annual value by denomination), official gold and foreign-exchange reserves (IMF International Liquidity and World Bank total reserves), and USGS Mineral Commodity Summaries gold, silver and platinum mine production. Not a live spot-price feed. Optional country (default USA, or global), metal (all, gold, silver, platinum), focus (all, circulation, reserves, mining) and limit. Free catalog: /api/v1/reserves/catalog. Official, free, public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: Coinbase CDP USDC on Base + PayAI USDC (Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "category": "Finance & Markets",
+      "listed_by": "PayAI",
+      "listed_method": "GET",
+      "own_service": true,
+      "featured": true,
+      "own_paid": true,
+      "probe_method": "GET",
+      "payment_sent": false,
+      "http_status": 402,
+      "content_type": "application/json; charset=utf-8",
+      "latency_ms": 135,
+      "verified_402": true,
+      "verified_at": "2026-12-30T15:30:38.033536Z",
+      "x402_version": 2,
+      "parse_source": "PAYMENT-REQUIRED header",
+      "price_usdc": 0.03,
+      "networks": [
+        "eip155:8453",
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+        "eip155:137",
+        "eip155:42161",
+        "eip155:43114",
+        "eip155:56",
+        "xrpl:0",
+        "stellar:pubnet"
+      ],
+      "schemes": [
+        "exact"
+      ],
+      "advertised_rails": [
+        "coinbase_cdp",
+        "payai",
+        "xrpl_t54",
+        "stellar_oz"
+      ],
+      "facilitator": "PayAI",
+      "note": null,
+      "compatible_wallets": [
+        "privy",
+        "binance-baw",
+        "ows",
+        "coinbase",
+        "stellar-oz"
+      ],
+      "protocols": [
+        "x402"
+      ],
+      "slug": "overload-studio-physical-world-agent-data-api-currency-in-circulation-central-bank-reserves-and"
+    },
+    {
+      "id": "os-agent-data-api:/api/v1/security/x402-audit",
+      "name": "Overload Studio Agentic Commerce Data API — x402 Endpoint Security Auditor ($0.05)",
+      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/security/x402-audit?url=https%3A%2F%2Fos.overloadstudio.ca%2Fapi%2Fv1%2Fpayments%2Fiso20022-validate",
+      "description": "Passive x402 endpoint security audit: checks HTTP 402 compliance, PAYMENT-REQUIRED header vs JSON body parity, version/scheme/amount/timeout validity, EVM payTo consistency, official USDC/RLUSD asset contracts, facilitator URLs, Solana extra.feePayer, Coinbase Bazaar hijack signals, HTTPS/HSTS/security headers, CORS misconfigurations, server version disclosure, and PQC TLS hybrid key exchange. Returns 0-100 score, findings, and exact code/header fixes. Stateless, zero data retention.",
+      "category": "Developer & Infra",
+      "listed_by": "PayAI",
+      "listed_method": "GET",
+      "own_service": true,
+      "featured": true,
+      "own_paid": true,
+      "probe_method": "GET",
+      "payment_sent": false,
+      "http_status": 402,
+      "content_type": "application/json; charset=utf-8",
+      "latency_ms": 95,
+      "verified_402": true,
+      "verified_at": "2026-12-30T16:50:29.145Z",
+      "x402_version": 2,
+      "parse_source": "PAYMENT-REQUIRED header",
+      "price_usdc": 0.05,
+      "networks": [
+        "eip155:8453",
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+        "eip155:137",
+        "eip155:42161",
+        "eip155:43114",
+        "eip155:56",
+        "xrpl:0",
+        "stellar:pubnet"
+      ],
+      "schemes": [
+        "exact"
+      ],
+      "advertised_rails": [
+        "coinbase_cdp",
+        "payai",
+        "xrpl_t54",
+        "stellar_oz"
+      ],
+      "facilitator": "PayAI",
+      "note": null,
+      "compatible_wallets": [
+        "privy",
+        "binance-baw",
+        "ows",
+        "coinbase",
+        "stellar-oz"
+      ],
+      "protocols": [
+        "x402"
+      ],
+      "slug": "overload-studio-agentic-commerce-data-api-x402-endpoint-security-auditor-0-05"
+    },
+    {
+      "id": "os-agent-data-api:/api/v1/security/dependency-audit",
+      "name": "Overload Studio Agentic Commerce Data API — Software Dependency Vulnerability Auditor (OSV.dev) ($0.03)",
+      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/security/dependency-audit?packages=npm:lodash@4.17.15",
+      "description": "Audit software dependencies against Google OSV.dev: POST package.json, package-lock.json (capped at 256 KB / 250 packages), requirements.txt, or JSON list, or pass GET ?packages=. Returns CVE/GHSA IDs, severity, summaries, minimum fixed versions, and exact npm/pip upgrade commands. Stateless, zero data retention.",
+      "category": "Developer & Infra",
+      "listed_by": "PayAI",
+      "listed_method": "GET",
+      "own_service": true,
+      "featured": true,
+      "own_paid": true,
+      "probe_method": "GET",
+      "payment_sent": false,
+      "http_status": 402,
+      "content_type": "application/json; charset=utf-8",
+      "latency_ms": 88,
+      "verified_402": true,
+      "verified_at": "2026-12-30T16:50:29.145Z",
+      "x402_version": 2,
+      "parse_source": "PAYMENT-REQUIRED header",
+      "price_usdc": 0.03,
+      "networks": [
+        "eip155:8453",
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+        "eip155:137",
+        "eip155:42161",
+        "eip155:43114",
+        "eip155:56",
+        "xrpl:0",
+        "stellar:pubnet"
+      ],
+      "schemes": [
+        "exact"
+      ],
+      "advertised_rails": [
+        "coinbase_cdp",
+        "payai",
+        "xrpl_t54",
+        "stellar_oz"
+      ],
+      "facilitator": "PayAI",
+      "note": null,
+      "compatible_wallets": [
+        "privy",
+        "binance-baw",
+        "ows",
+        "coinbase",
+        "stellar-oz"
+      ],
+      "protocols": [
+        "x402"
+      ],
+      "slug": "overload-studio-agentic-commerce-data-api-software-dependency-vulnerability-auditor-osv-dev-0-03"
+    },
+    {
+      "id": "os-agent-data-api:/api/v1/security/wallet-poisoning",
+      "name": "Overload Studio Agentic Commerce Data API — Base USDC Wallet Address-Poisoning Detector ($0.03)",
+      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/security/wallet-poisoning?address=0x8C89E4B26eEd83fDea9618745530F510B08Cf665&chain=base",
+      "description": "Scan recent incoming Base USDC Transfer logs for an EVM wallet via keyless public RPC to detect address-poisoning attacks: tiny dust or 0-value transfers, vanity lookalike senders matching first and last 4-6+ hex characters of real counterparties, and batched contract poisoning transactions. Returns each suspicious sender, imitated address, tx hash, timestamp, and fix guidance. Stateless, zero data retention.",
+      "category": "Finance & Markets",
+      "listed_by": "PayAI",
+      "listed_method": "GET",
+      "own_service": true,
+      "featured": true,
+      "own_paid": true,
+      "probe_method": "GET",
+      "payment_sent": false,
+      "http_status": 402,
+      "content_type": "application/json; charset=utf-8",
+      "latency_ms": 92,
+      "verified_402": true,
+      "verified_at": "2026-12-30T16:50:29.145Z",
+      "x402_version": 2,
+      "parse_source": "PAYMENT-REQUIRED header",
+      "price_usdc": 0.03,
+      "networks": [
+        "eip155:8453",
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+        "eip155:137",
+        "eip155:42161",
+        "eip155:43114",
+        "eip155:56",
+        "xrpl:0",
+        "stellar:pubnet"
+      ],
+      "schemes": [
+        "exact"
+      ],
+      "advertised_rails": [
+        "coinbase_cdp",
+        "payai",
+        "xrpl_t54",
+        "stellar_oz"
+      ],
+      "facilitator": "PayAI",
+      "note": null,
+      "compatible_wallets": [
+        "privy",
+        "binance-baw",
+        "ows",
+        "coinbase",
+        "stellar-oz"
+      ],
+      "protocols": [
+        "x402"
+      ],
+      "slug": "overload-studio-agentic-commerce-data-api-base-usdc-wallet-address-poisoning-detector-0-03"
+    },
+    {
+      "id": "os-agent-data-api:/api/v1/security/full-report",
+      "name": "Overload Studio Agentic Commerce Data API — Human-Facing Full Security Audit Report ($9.00)",
+      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/security/full-report?mode=x402&url=https%3A%2F%2Fos.overloadstudio.ca%2Fapi%2Fv1%2Fpayments%2Fiso20022-validate",
+      "description": "Full human-facing security audit report ($9 USDC one-time, all 8 rails) powering https://x402search.com/security-check/. Supports mode=x402, mode=deps, or mode=wallet and returns every finding with plain-English explanation, exact code/config fixes, upgrade commands, and printable PDF report metadata. Stateless, zero data retention.",
+      "category": "Developer & Infra",
+      "listed_by": "PayAI",
+      "listed_method": "GET",
+      "own_service": true,
+      "featured": true,
+      "own_paid": true,
+      "probe_method": "GET",
+      "payment_sent": false,
+      "http_status": 402,
+      "content_type": "application/json; charset=utf-8",
+      "latency_ms": 90,
+      "verified_402": true,
+      "verified_at": "2026-12-30T16:50:29.145Z",
+      "x402_version": 2,
+      "parse_source": "PAYMENT-REQUIRED header",
+      "price_usdc": 9,
+      "networks": [
+        "eip155:8453",
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+        "eip155:137",
+        "eip155:42161",
+        "eip155:43114",
+        "eip155:56",
+        "xrpl:0",
+        "stellar:pubnet"
+      ],
+      "schemes": [
+        "exact"
+      ],
+      "advertised_rails": [
+        "coinbase_cdp",
+        "payai",
+        "xrpl_t54",
+        "stellar_oz"
+      ],
+      "facilitator": "PayAI",
+      "note": null,
+      "compatible_wallets": [
+        "privy",
+        "binance-baw",
+        "ows",
+        "coinbase",
+        "stellar-oz"
+      ],
+      "protocols": [
+        "x402"
+      ],
+      "slug": "overload-studio-agentic-commerce-data-api-human-facing-full-security-audit-report-9-00"
     }
   ],
   "cc56_multichain": {
@@ -102652,6 +103246,171 @@
           "pqc"
         ],
         "description_len": 314,
+        "ok": true
+      }
+    ]
+  },
+  "cc110_global_institutional_safety_pack": {
+    "applied_at": "2026-12-29T23:02:17.724351Z",
+    "before": {
+      "endpoints": 1583,
+      "verified": 1512
+    },
+    "after": {
+      "endpoints": 1587,
+      "verified": 1516
+    },
+    "added": [
+      "os-agent-data-api:/api/v1/corporate/filings?ticker=NVDA",
+      "os-agent-data-api:/api/v1/pharma/safety?query=semaglutide",
+      "pw-agent-data-api:/api/v1/vehicles/recalls?make=FORD&model=F-150&year=2024",
+      "pw-agent-data-api:/api/v1/un/global-intel?country=global"
+    ],
+    "probe_policy": "read-only GET, no payment headers, zero payments",
+    "probes": [
+      {
+        "path": "/api/v1/corporate/filings?ticker=NVDA",
+        "method": "GET",
+        "status": 402,
+        "rails": 8,
+        "bazaar": true,
+        "serviceName": "Overload Studio Commerce API",
+        "tags": [
+          "sec",
+          "edgar",
+          "corporate-filings",
+          "insider-trading",
+          "reserves"
+        ],
+        "description_len": 492,
+        "solana_feePayer": "CjNFTjvBhbJJd2B5ePPMHRLx1ELZpa8dwQgGL727eKww",
+        "ok": true
+      },
+      {
+        "path": "/api/v1/pharma/safety?query=semaglutide",
+        "method": "GET",
+        "status": 402,
+        "rails": 8,
+        "bazaar": true,
+        "serviceName": "Overload Studio Commerce API",
+        "tags": [
+          "clinical-trials",
+          "fda-recalls",
+          "drug-shortages",
+          "health-canada",
+          "pharma"
+        ],
+        "description_len": 496,
+        "solana_feePayer": "CjNFTjvBhbJJd2B5ePPMHRLx1ELZpa8dwQgGL727eKww",
+        "ok": true
+      },
+      {
+        "path": "/api/v1/vehicles/recalls?make=FORD&model=F-150&year=2024",
+        "method": "GET",
+        "status": 402,
+        "rails": 8,
+        "bazaar": true,
+        "serviceName": "Overload Studio Physical Data",
+        "tags": [
+          "vehicle-recalls",
+          "trucks",
+          "nhtsa",
+          "transport-canada",
+          "safety-ratings"
+        ],
+        "description_len": 497,
+        "solana_feePayer": "CjNFTjvBhbJJd2B5ePPMHRLx1ELZpa8dwQgGL727eKww",
+        "ok": true
+      },
+      {
+        "path": "/api/v1/un/global-intel?country=global",
+        "method": "GET",
+        "status": 402,
+        "rails": 8,
+        "bazaar": true,
+        "serviceName": "Overload Studio Physical Data",
+        "tags": [
+          "united-nations",
+          "humanitarian",
+          "displacement",
+          "global-health",
+          "macro"
+        ],
+        "description_len": 493,
+        "solana_feePayer": "CjNFTjvBhbJJd2B5ePPMHRLx1ELZpa8dwQgGL727eKww",
+        "ok": true
+      }
+    ]
+  },
+  "cc111_cross_border_payments_bullion_pack": {
+    "applied_at": "2026-12-30T15:30:38.033536Z",
+    "before": {
+      "endpoints": 1587,
+      "verified": 1516
+    },
+    "after": {
+      "endpoints": 1590,
+      "verified": 1519
+    },
+    "added": [
+      "os-agent-data-api:/api/v1/payments/iso20022-validate?iban=DE89370400440532013000&bic=DEUTDEFF&currency=EUR",
+      "pw-agent-data-api:/api/v1/central-banks/global?country=CAN",
+      "pw-agent-data-api:/api/v1/reserves/bullion?country=USA"
+    ],
+    "probe_policy": "read-only GET, no payment headers, zero payments",
+    "probes": [
+      {
+        "path": "/api/v1/payments/iso20022-validate?iban=DE89370400440532013000&bic=DEUTDEFF&currency=EUR",
+        "method": "GET",
+        "status": 402,
+        "rails": 8,
+        "bazaar": true,
+        "serviceName": "Overload Studio Commerce API",
+        "tags": [
+          "iso-20022",
+          "iban",
+          "bic-swift",
+          "lei",
+          "fednow"
+        ],
+        "description_len": 493,
+        "solana_feePayer": "CjNFTjvBhbJJd2B5ePPMHRLx1ELZpa8dwQgGL727eKww",
+        "ok": true
+      },
+      {
+        "path": "/api/v1/central-banks/global?country=CAN",
+        "method": "GET",
+        "status": 402,
+        "rails": 8,
+        "bazaar": true,
+        "serviceName": "Overload Studio Physical Data",
+        "tags": [
+          "central-banks",
+          "policy-rates",
+          "fx-rates",
+          "bis",
+          "remittances"
+        ],
+        "description_len": 494,
+        "solana_feePayer": "CjNFTjvBhbJJd2B5ePPMHRLx1ELZpa8dwQgGL727eKww",
+        "ok": true
+      },
+      {
+        "path": "/api/v1/reserves/bullion?country=USA",
+        "method": "GET",
+        "status": 402,
+        "rails": 8,
+        "bazaar": true,
+        "serviceName": "Overload Studio Physical Data",
+        "tags": [
+          "currency-circulation",
+          "gold-reserves",
+          "central-bank-reserves",
+          "usgs",
+          "precious-metals"
+        ],
+        "description_len": 496,
+        "solana_feePayer": "CjNFTjvBhbJJd2B5ePPMHRLx1ELZpa8dwQgGL727eKww",
         "ok": true
       }
     ]
