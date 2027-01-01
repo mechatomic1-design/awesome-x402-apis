@@ -1,6 +1,6 @@
 {
   "schema": "x402search.verified-index.v2",
-  "generated_at": "2026-12-24T21:50:48.393Z",
+  "generated_at": "2027-01-01T01:18:35.077418Z",
   "probe_started_at": "2026-12-24T16:22:41.108Z",
   "probe_policy": {
     "method": "GET",
@@ -121,96 +121,10 @@
     "max_per_host": 4
   },
   "summary": {
-    "probed_total": 1156,
-    "external_probed": 1120,
-    "external_verified_402": 1060,
-    "external_http_402_any": 1064,
-    "external_status_breakdown": {
-      "0": 7,
-      "200": 4,
-      "400": 3,
-      "402": 1064,
-      "403": 1,
-      "404": 31,
-      "410": 3,
-      "502": 4,
-      "503": 1,
-      "530": 2
-    },
-    "external_by_listed_by": {
-      "CDP": 680,
-      "PayAI": 205,
-      "Other": 235
-    },
-    "external_verified_by_listed_by": {
-      "CDP": 679,
-      "PayAI": 174,
-      "Other": 207
-    },
-    "external_verified_by_category": {
-      "Public & Gov Data": 170,
-      "AI & LLMs": 180,
-      "Search & Scraping": 165,
-      "Finance & Markets": 196,
-      "Developer & Infra": 183,
-      "Geo & Weather": 166
-    },
-    "own_probed": 41,
-    "own_paid_routes_verified_402": 30,
-    "own_paid_routes": 30,
-    "median_latency_ms_verified": 284,
-    "endpoints_indexed": 1552,
-    "live_verified_402": 1481,
-    "by_chain": {
-      "base": {
-        "indexed": 1044,
-        "live_verified_402": 1044
-      },
-      "solana": {
-        "indexed": 515,
-        "live_verified_402": 515
-      },
-      "polygon": {
-        "indexed": 472,
-        "live_verified_402": 472
-      },
-      "arbitrum": {
-        "indexed": 391,
-        "live_verified_402": 391
-      },
-      "avalanche": {
-        "indexed": 156,
-        "live_verified_402": 156
-      },
-      "celo": {
-        "indexed": 98,
-        "live_verified_402": 98
-      },
-      "bnb": {
-        "indexed": 88,
-        "live_verified_402": 88
-      },
-      "optimism": {
-        "indexed": 100,
-        "live_verified_402": 100
-      },
-      "algorand": {
-        "indexed": 113,
-        "live_verified_402": 113
-      },
-      "hedera": {
-        "indexed": 18,
-        "live_verified_402": 18
-      },
-      "stellar": {
-        "indexed": 103,
-        "live_verified_402": 103
-      },
-      "xrpl": {
-        "indexed": 166,
-        "live_verified_402": 166
-      }
-    }
+    "endpoints_indexed": 1581,
+    "live_verified_402": 1521,
+    "own_paid_routes": 70,
+    "own_paid_routes_verified_402": 70
   },
   "endpoints": [
     {
@@ -25021,156 +24935,6 @@
       "slug": "weather-forecast-agent-data-tools-revmesh2074-workers-dev-weather"
     },
     {
-      "id": "jlhq-agent-api:/",
-      "name": "JobLockHQ Permit Data Agent API — Agent API overview",
-      "url": "https://jlhq-agent-api-staging.mechatomic1.workers.dev/",
-      "description": "Certified, commercially licensed, aggregate-only permit intelligence for 29 US/CA cities. Zero PII. Overload Studio / JobLockHQ public-record data for AI agents. Dual-rail x402: PayAI (Base, Solana) + Stripe Machine Payments.",
-      "category": "Public & Gov Data",
-      "listed_by": "PayAI",
-      "listed_method": "GET",
-      "own_service": true,
-      "featured": false,
-      "own_paid": false,
-      "probe_method": "GET",
-      "payment_sent": false,
-      "http_status": 200,
-      "content_type": "application/json; charset=utf-8",
-      "latency_ms": 93,
-      "verified_402": false,
-      "verified_at": "2026-12-24T21:50:45.584Z",
-      "x402_version": null,
-      "parse_source": null,
-      "price_usdc": null,
-      "networks": [],
-      "schemes": [],
-      "advertised_rails": [],
-      "facilitator": null,
-      "note": "HTTP 200 without payment (free, or payment not enforced on GET)",
-      "compatible_wallets": [],
-      "protocols": [],
-      "slug": "joblockhq-permit-data-agent-api-agent-api-overview"
-    },
-    {
-      "id": "jlhq-agent-api:/api/v1/catalog",
-      "name": "JobLockHQ Permit Data Agent API — free catalog (29 cities)",
-      "url": "https://jlhq-agent-api-staging.mechatomic1.workers.dev/api/v1/catalog",
-      "description": "Certified, commercially licensed, aggregate-only permit intelligence for 29 US/CA cities. Zero PII. Overload Studio / JobLockHQ public-record data for AI agents. Dual-rail x402: PayAI (Base, Solana) + Stripe Machine Payments.",
-      "category": "Public & Gov Data",
-      "listed_by": "PayAI",
-      "listed_method": "GET",
-      "own_service": true,
-      "featured": false,
-      "own_paid": false,
-      "probe_method": "GET",
-      "payment_sent": false,
-      "http_status": 200,
-      "content_type": "application/json; charset=utf-8",
-      "latency_ms": 100,
-      "verified_402": false,
-      "verified_at": "2026-12-24T21:50:45.601Z",
-      "x402_version": null,
-      "parse_source": null,
-      "price_usdc": null,
-      "networks": [],
-      "schemes": [],
-      "advertised_rails": [],
-      "facilitator": null,
-      "note": "HTTP 200 without payment (free, or payment not enforced on GET)",
-      "compatible_wallets": [],
-      "protocols": [],
-      "slug": "joblockhq-permit-data-agent-api-free-catalog-29-cities"
-    },
-    {
-      "id": "jlhq-agent-api:/llms.txt",
-      "name": "JobLockHQ Permit Data Agent API — llms.txt",
-      "url": "https://jlhq-agent-api-staging.mechatomic1.workers.dev/llms.txt",
-      "description": "Certified, commercially licensed, aggregate-only permit intelligence for 29 US/CA cities. Zero PII. Overload Studio / JobLockHQ public-record data for AI agents. Dual-rail x402: PayAI (Base, Solana) + Stripe Machine Payments.",
-      "category": "Public & Gov Data",
-      "listed_by": "PayAI",
-      "listed_method": "GET",
-      "own_service": true,
-      "featured": false,
-      "own_paid": false,
-      "probe_method": "GET",
-      "payment_sent": false,
-      "http_status": 200,
-      "content_type": "text/plain; charset=utf-8",
-      "latency_ms": 107,
-      "verified_402": false,
-      "verified_at": "2026-12-24T21:50:45.609Z",
-      "x402_version": null,
-      "parse_source": null,
-      "price_usdc": null,
-      "networks": [],
-      "schemes": [],
-      "advertised_rails": [],
-      "facilitator": null,
-      "note": "HTTP 200 without payment (free, or payment not enforced on GET)",
-      "compatible_wallets": [],
-      "protocols": [],
-      "slug": "joblockhq-permit-data-agent-api-llms-txt"
-    },
-    {
-      "id": "jlhq-agent-api:/.well-known/x402.json",
-      "name": "JobLockHQ Permit Data Agent API — x402 manifest",
-      "url": "https://jlhq-agent-api-staging.mechatomic1.workers.dev/.well-known/x402.json",
-      "description": "Certified, commercially licensed, aggregate-only permit intelligence for 29 US/CA cities. Zero PII. Overload Studio / JobLockHQ public-record data for AI agents. Dual-rail x402: PayAI (Base, Solana) + Stripe Machine Payments.",
-      "category": "Public & Gov Data",
-      "listed_by": "PayAI",
-      "listed_method": "GET",
-      "own_service": true,
-      "featured": false,
-      "own_paid": false,
-      "probe_method": "GET",
-      "payment_sent": false,
-      "http_status": 200,
-      "content_type": "application/json; charset=utf-8",
-      "latency_ms": 108,
-      "verified_402": false,
-      "verified_at": "2026-12-24T21:50:45.647Z",
-      "x402_version": null,
-      "parse_source": null,
-      "price_usdc": null,
-      "networks": [],
-      "schemes": [],
-      "advertised_rails": [],
-      "facilitator": null,
-      "note": "HTTP 200 without payment (free, or payment not enforced on GET)",
-      "compatible_wallets": [],
-      "protocols": [],
-      "slug": "joblockhq-permit-data-agent-api-x402-manifest"
-    },
-    {
-      "id": "jlhq-agent-api:/api/v1/deposit-limits/regions",
-      "name": "JobLockHQ Permit Data Agent API — deposit-limit regions (free)",
-      "url": "https://jlhq-agent-api-staging.mechatomic1.workers.dev/api/v1/deposit-limits/regions",
-      "description": "US/Canada statutory contractor deposit-limit and payment-rule entries with citations (general legal information, not legal advice). Overload Studio / JobLockHQ public-record data for AI agents. Dual-rail x402: PayAI (Base, Solana) + Stripe Machine Payments.",
-      "category": "Public & Gov Data",
-      "listed_by": "PayAI",
-      "listed_method": "GET",
-      "own_service": true,
-      "featured": false,
-      "own_paid": false,
-      "probe_method": "GET",
-      "payment_sent": false,
-      "http_status": 200,
-      "content_type": "application/json; charset=utf-8",
-      "latency_ms": 103,
-      "verified_402": false,
-      "verified_at": "2026-12-24T21:50:45.648Z",
-      "x402_version": null,
-      "parse_source": null,
-      "price_usdc": null,
-      "networks": [],
-      "schemes": [],
-      "advertised_rails": [],
-      "facilitator": null,
-      "note": "HTTP 200 without payment (free, or payment not enforced on GET)",
-      "compatible_wallets": [],
-      "protocols": [],
-      "slug": "joblockhq-permit-data-agent-api-deposit-limit-regions-free"
-    },
-    {
       "id": "jlhq-agent-api:/api/v1/permits?city=minneapolis-mn&trade=plumbing",
       "name": "JobLockHQ Permit Data Agent API — Permits: Minneapolis plumbing ($0.10)",
       "url": "https://jlhq-agent-api-staging.mechatomic1.workers.dev/api/v1/permits?city=minneapolis-mn&trade=plumbing",
@@ -25214,96 +24978,6 @@
         "x402"
       ],
       "slug": "joblockhq-permit-data-agent-api-permits-minneapolis-plumbing-0-10"
-    },
-    {
-      "id": "jlhq-agent-api:/api/v1/permits?city=toronto-on&trade=plumbing",
-      "name": "JobLockHQ Permit Data Agent API — Permits: Toronto plumbing ($0.10)",
-      "url": "https://jlhq-agent-api-staging.mechatomic1.workers.dev/api/v1/permits?city=toronto-on&trade=plumbing",
-      "description": "Certified, commercially licensed, aggregate-only permit intelligence for 29 US/CA cities. Zero PII. Overload Studio / JobLockHQ public-record data for AI agents. Dual-rail x402: PayAI (Base, Solana) + Stripe Machine Payments.",
-      "category": "Public & Gov Data",
-      "listed_by": "PayAI",
-      "listed_method": "GET",
-      "own_service": true,
-      "featured": true,
-      "own_paid": true,
-      "probe_method": "GET",
-      "payment_sent": false,
-      "http_status": 402,
-      "content_type": "application/json; charset=utf-8",
-      "latency_ms": 39,
-      "verified_402": true,
-      "verified_at": "2026-12-24T21:50:45.624Z",
-      "x402_version": 2,
-      "parse_source": "PAYMENT-REQUIRED header",
-      "price_usdc": 0.1,
-      "networks": [
-        "eip155:8453",
-        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-        "eip155:137"
-      ],
-      "schemes": [
-        "exact"
-      ],
-      "advertised_rails": [
-        "payai"
-      ],
-      "facilitator": "PayAI",
-      "note": null,
-      "compatible_wallets": [
-        "privy",
-        "binance-baw",
-        "ows",
-        "coinbase"
-      ],
-      "protocols": [
-        "x402"
-      ],
-      "slug": "joblockhq-permit-data-agent-api-permits-toronto-plumbing-0-10"
-    },
-    {
-      "id": "jlhq-agent-api:/api/v1/permits?city=boulder-co&trade=demolition-permit",
-      "name": "JobLockHQ Permit Data Agent API — Permits: Boulder demolition ($0.10)",
-      "url": "https://jlhq-agent-api-staging.mechatomic1.workers.dev/api/v1/permits?city=boulder-co&trade=demolition-permit",
-      "description": "Certified, commercially licensed, aggregate-only permit intelligence for 29 US/CA cities. Zero PII. Overload Studio / JobLockHQ public-record data for AI agents. Dual-rail x402: PayAI (Base, Solana) + Stripe Machine Payments.",
-      "category": "Public & Gov Data",
-      "listed_by": "PayAI",
-      "listed_method": "GET",
-      "own_service": true,
-      "featured": true,
-      "own_paid": true,
-      "probe_method": "GET",
-      "payment_sent": false,
-      "http_status": 402,
-      "content_type": "application/json; charset=utf-8",
-      "latency_ms": 30,
-      "verified_402": true,
-      "verified_at": "2026-12-24T21:50:45.631Z",
-      "x402_version": 2,
-      "parse_source": "PAYMENT-REQUIRED header",
-      "price_usdc": 0.1,
-      "networks": [
-        "eip155:8453",
-        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-        "eip155:137"
-      ],
-      "schemes": [
-        "exact"
-      ],
-      "advertised_rails": [
-        "payai"
-      ],
-      "facilitator": "PayAI",
-      "note": null,
-      "compatible_wallets": [
-        "privy",
-        "binance-baw",
-        "ows",
-        "coinbase"
-      ],
-      "protocols": [
-        "x402"
-      ],
-      "slug": "joblockhq-permit-data-agent-api-permits-boulder-demolition-0-10"
     },
     {
       "id": "jlhq-agent-api:/api/v1/market-summary?city=new-orleans-la",
@@ -25351,51 +25025,6 @@
       "slug": "joblockhq-permit-data-agent-api-market-summary-new-orleans-0-25"
     },
     {
-      "id": "jlhq-agent-api:/api/v1/market-summary?city=east-baton-rouge-parish-la",
-      "name": "JobLockHQ Permit Data Agent API — Market Summary: East Baton Rouge ($0.25)",
-      "url": "https://jlhq-agent-api-staging.mechatomic1.workers.dev/api/v1/market-summary?city=east-baton-rouge-parish-la",
-      "description": "Certified, commercially licensed, aggregate-only permit intelligence for 29 US/CA cities. Zero PII. Overload Studio / JobLockHQ public-record data for AI agents. Dual-rail x402: PayAI (Base, Solana) + Stripe Machine Payments.",
-      "category": "Public & Gov Data",
-      "listed_by": "PayAI",
-      "listed_method": "GET",
-      "own_service": true,
-      "featured": true,
-      "own_paid": true,
-      "probe_method": "GET",
-      "payment_sent": false,
-      "http_status": 402,
-      "content_type": "application/json; charset=utf-8",
-      "latency_ms": 64,
-      "verified_402": true,
-      "verified_at": "2026-12-24T21:50:45.676Z",
-      "x402_version": 2,
-      "parse_source": "PAYMENT-REQUIRED header",
-      "price_usdc": 0.25,
-      "networks": [
-        "eip155:8453",
-        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-        "eip155:137"
-      ],
-      "schemes": [
-        "exact"
-      ],
-      "advertised_rails": [
-        "payai"
-      ],
-      "facilitator": "PayAI",
-      "note": null,
-      "compatible_wallets": [
-        "privy",
-        "binance-baw",
-        "ows",
-        "coinbase"
-      ],
-      "protocols": [
-        "x402"
-      ],
-      "slug": "joblockhq-permit-data-agent-api-market-summary-east-baton-rouge-0-25"
-    },
-    {
       "id": "jlhq-agent-api:/api/v1/deposit-limits?region=CA",
       "name": "JobLockHQ Permit Data Agent API — Contractor Deposit Limits: California ($0.05)",
       "url": "https://jlhq-agent-api-staging.mechatomic1.workers.dev/api/v1/deposit-limits?region=CA",
@@ -25439,51 +25068,6 @@
         "x402"
       ],
       "slug": "joblockhq-permit-data-agent-api-contractor-deposit-limits-california-0-05"
-    },
-    {
-      "id": "jlhq-agent-api:/api/v1/deposit-limits?region=ON",
-      "name": "JobLockHQ Permit Data Agent API — Contractor Deposit Limits: Ontario ($0.05)",
-      "url": "https://jlhq-agent-api-staging.mechatomic1.workers.dev/api/v1/deposit-limits?region=ON",
-      "description": "US/Canada statutory contractor deposit-limit and payment-rule entries with citations (general legal information, not legal advice). Overload Studio / JobLockHQ public-record data for AI agents. Dual-rail x402: PayAI (Base, Solana) + Stripe Machine Payments.",
-      "category": "Public & Gov Data",
-      "listed_by": "PayAI",
-      "listed_method": "GET",
-      "own_service": true,
-      "featured": true,
-      "own_paid": true,
-      "probe_method": "GET",
-      "payment_sent": false,
-      "http_status": 402,
-      "content_type": "application/json; charset=utf-8",
-      "latency_ms": 122,
-      "verified_402": true,
-      "verified_at": "2026-12-24T21:50:45.746Z",
-      "x402_version": 2,
-      "parse_source": "PAYMENT-REQUIRED header",
-      "price_usdc": 0.05,
-      "networks": [
-        "eip155:8453",
-        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-        "eip155:137"
-      ],
-      "schemes": [
-        "exact"
-      ],
-      "advertised_rails": [
-        "payai"
-      ],
-      "facilitator": "PayAI",
-      "note": null,
-      "compatible_wallets": [
-        "privy",
-        "binance-baw",
-        "ows",
-        "coinbase"
-      ],
-      "protocols": [
-        "x402"
-      ],
-      "slug": "joblockhq-permit-data-agent-api-contractor-deposit-limits-ontario-0-05"
     },
     {
       "id": "jlhq-agent-api:/api/v1/gov-contracts?state=TX&max_amount=50000",
@@ -25872,190 +25456,10 @@
       "slug": "joblockhq-permit-data-agent-api-osha-construction-inspections-texas-0-10"
     },
     {
-      "id": "jlhq-agent-api:/api/v1/construction-wages/trades",
-      "name": "JobLockHQ Permit Data Agent API — construction wage trades (free)",
-      "url": "https://jlhq-agent-api-staging.mechatomic1.workers.dev/api/v1/construction-wages/trades",
-      "description": "Free list of the 10 supported construction trades, SOC codes and state coverage for the BLS OEWS construction-wages route.",
-      "category": "Public & Gov Data",
-      "listed_by": "PayAI",
-      "listed_method": "GET",
-      "own_service": true,
-      "featured": false,
-      "own_paid": false,
-      "probe_method": "GET",
-      "payment_sent": false,
-      "http_status": 200,
-      "content_type": "application/json; charset=utf-8",
-      "latency_ms": 20,
-      "verified_402": false,
-      "verified_at": "2026-12-24T21:50:45.708Z",
-      "x402_version": null,
-      "parse_source": null,
-      "price_usdc": null,
-      "networks": [],
-      "schemes": [],
-      "advertised_rails": [],
-      "facilitator": null,
-      "note": "HTTP 200 without payment (free, or payment not enforced on GET)",
-      "compatible_wallets": [],
-      "protocols": [],
-      "slug": "joblockhq-permit-data-agent-api-construction-wage-trades-free"
-    },
-    {
-      "id": "os-agent-data-api:/",
-      "name": "Overload Studio Agentic Commerce Data API — Agent API overview",
-      "url": "https://os-agent-data-api.mechatomic1.workers.dev/",
-      "description": "Nine official US government data lookups (OFAC, FDIC, SEC, NPI, openFDA, HTS, CPSC, NHTSA, FEMA) at $0.05 USDC per call. Official, free, public-domain US government data for AI agents and agentic commerce by Overload Studio. Stateless, zero data retention, zero patient data. Dual-rail x402: PayAI (Base, Solana) + Stripe Machine Payments.",
-      "category": "Public & Gov Data",
-      "listed_by": "PayAI",
-      "listed_method": "GET",
-      "own_service": true,
-      "featured": false,
-      "own_paid": false,
-      "probe_method": "GET",
-      "payment_sent": false,
-      "http_status": 200,
-      "content_type": "application/json; charset=utf-8",
-      "latency_ms": 267,
-      "verified_402": false,
-      "verified_at": "2026-12-24T21:50:45.965Z",
-      "x402_version": null,
-      "parse_source": null,
-      "price_usdc": null,
-      "networks": [],
-      "schemes": [],
-      "advertised_rails": [],
-      "facilitator": null,
-      "note": "HTTP 200 without payment (free, or payment not enforced on GET)",
-      "compatible_wallets": [],
-      "protocols": [],
-      "slug": "overload-studio-agentic-commerce-data-api-agent-api-overview"
-    },
-    {
-      "id": "os-agent-data-api:/health",
-      "name": "Overload Studio Agentic Commerce Data API — health check",
-      "url": "https://os-agent-data-api.mechatomic1.workers.dev/health",
-      "description": "Nine official US government data lookups (OFAC, FDIC, SEC, NPI, openFDA, HTS, CPSC, NHTSA, FEMA) at $0.05 USDC per call. Official, free, public-domain US government data for AI agents and agentic commerce by Overload Studio. Stateless, zero data retention, zero patient data. Dual-rail x402: PayAI (Base, Solana) + Stripe Machine Payments.",
-      "category": "Public & Gov Data",
-      "listed_by": "PayAI",
-      "listed_method": "GET",
-      "own_service": true,
-      "featured": false,
-      "own_paid": false,
-      "probe_method": "GET",
-      "payment_sent": false,
-      "http_status": 200,
-      "content_type": "application/json; charset=utf-8",
-      "latency_ms": 260,
-      "verified_402": false,
-      "verified_at": "2026-12-24T21:50:45.965Z",
-      "x402_version": null,
-      "parse_source": null,
-      "price_usdc": null,
-      "networks": [],
-      "schemes": [],
-      "advertised_rails": [],
-      "facilitator": null,
-      "note": "HTTP 200 without payment (free, or payment not enforced on GET)",
-      "compatible_wallets": [],
-      "protocols": [],
-      "slug": "overload-studio-agentic-commerce-data-api-health-check"
-    },
-    {
-      "id": "os-agent-data-api:/api/v1/catalog",
-      "name": "Overload Studio Agentic Commerce Data API — free catalog (9 routes)",
-      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/catalog",
-      "description": "Nine official US government data lookups (OFAC, FDIC, SEC, NPI, openFDA, HTS, CPSC, NHTSA, FEMA) at $0.05 USDC per call. Official, free, public-domain US government data for AI agents and agentic commerce by Overload Studio. Stateless, zero data retention, zero patient data. Dual-rail x402: PayAI (Base, Solana) + Stripe Machine Payments.",
-      "category": "Public & Gov Data",
-      "listed_by": "PayAI",
-      "listed_method": "GET",
-      "own_service": true,
-      "featured": false,
-      "own_paid": false,
-      "probe_method": "GET",
-      "payment_sent": false,
-      "http_status": 200,
-      "content_type": "application/json; charset=utf-8",
-      "latency_ms": 295,
-      "verified_402": false,
-      "verified_at": "2026-12-24T21:50:46.001Z",
-      "x402_version": null,
-      "parse_source": null,
-      "price_usdc": null,
-      "networks": [],
-      "schemes": [],
-      "advertised_rails": [],
-      "facilitator": null,
-      "note": "HTTP 200 without payment (free, or payment not enforced on GET)",
-      "compatible_wallets": [],
-      "protocols": [],
-      "slug": "overload-studio-agentic-commerce-data-api-free-catalog-9-routes"
-    },
-    {
-      "id": "os-agent-data-api:/llms.txt",
-      "name": "Overload Studio Agentic Commerce Data API — llms.txt",
-      "url": "https://os-agent-data-api.mechatomic1.workers.dev/llms.txt",
-      "description": "Nine official US government data lookups (OFAC, FDIC, SEC, NPI, openFDA, HTS, CPSC, NHTSA, FEMA) at $0.05 USDC per call. Official, free, public-domain US government data for AI agents and agentic commerce by Overload Studio. Stateless, zero data retention, zero patient data. Dual-rail x402: PayAI (Base, Solana) + Stripe Machine Payments.",
-      "category": "Public & Gov Data",
-      "listed_by": "PayAI",
-      "listed_method": "GET",
-      "own_service": true,
-      "featured": false,
-      "own_paid": false,
-      "probe_method": "GET",
-      "payment_sent": false,
-      "http_status": 200,
-      "content_type": "text/plain; charset=utf-8",
-      "latency_ms": 294,
-      "verified_402": false,
-      "verified_at": "2026-12-24T21:50:46.002Z",
-      "x402_version": null,
-      "parse_source": null,
-      "price_usdc": null,
-      "networks": [],
-      "schemes": [],
-      "advertised_rails": [],
-      "facilitator": null,
-      "note": "HTTP 200 without payment (free, or payment not enforced on GET)",
-      "compatible_wallets": [],
-      "protocols": [],
-      "slug": "overload-studio-agentic-commerce-data-api-llms-txt"
-    },
-    {
-      "id": "os-agent-data-api:/.well-known/x402.json",
-      "name": "Overload Studio Agentic Commerce Data API — x402 manifest",
-      "url": "https://os-agent-data-api.mechatomic1.workers.dev/.well-known/x402.json",
-      "description": "Nine official US government data lookups (OFAC, FDIC, SEC, NPI, openFDA, HTS, CPSC, NHTSA, FEMA) at $0.05 USDC per call. Official, free, public-domain US government data for AI agents and agentic commerce by Overload Studio. Stateless, zero data retention, zero patient data. Dual-rail x402: PayAI (Base, Solana) + Stripe Machine Payments.",
-      "category": "Public & Gov Data",
-      "listed_by": "PayAI",
-      "listed_method": "GET",
-      "own_service": true,
-      "featured": false,
-      "own_paid": false,
-      "probe_method": "GET",
-      "payment_sent": false,
-      "http_status": 200,
-      "content_type": "application/json; charset=utf-8",
-      "latency_ms": 270,
-      "verified_402": false,
-      "verified_at": "2026-12-24T21:50:45.982Z",
-      "x402_version": null,
-      "parse_source": null,
-      "price_usdc": null,
-      "networks": [],
-      "schemes": [],
-      "advertised_rails": [],
-      "facilitator": null,
-      "note": "HTTP 200 without payment (free, or payment not enforced on GET)",
-      "compatible_wallets": [],
-      "protocols": [],
-      "slug": "overload-studio-agentic-commerce-data-api-x402-manifest"
-    },
-    {
       "id": "os-agent-data-api:/api/v1/ofac-sanctions?name=banco%20nacional%20de%20cuba&limit=5",
       "name": "Overload Studio Agentic Commerce Data API — OFAC SDN sanctions screening ($0.05)",
-      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/ofac-sanctions?name=banco%20nacional%20de%20cuba&limit=5",
-      "description": "Fuzzy name screening against the US Treasury OFAC Specially Designated Nationals list and aliases ($0.05). Official, free, public-domain US government data for AI agents and agentic commerce by Overload Studio. Stateless, zero data retention, zero patient data. Dual-rail x402: PayAI (Base, Solana) + Stripe Machine Payments.",
+      "url": "https://os.overloadstudio.ca/api/v1/ofac-sanctions?name=banco%20nacional%20de%20cuba&limit=5",
+      "description": "Screen a person or organization by name against the US Treasury OFAC SDN list. Each result identifies the listed entity, matched name or alias, match type, score and sanctions programs. Review possible matches manually before acting. This lookup costs $0.05. See the free catalog at /api/v1/catalog for request examples.",
       "category": "Public & Gov Data",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -26107,8 +25511,8 @@
     {
       "id": "os-agent-data-api:/api/v1/fdic-bank?name=wells%20fargo&limit=3",
       "name": "Overload Studio Agentic Commerce Data API — FDIC BankFind institution lookup ($0.05)",
-      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/fdic-bank?name=wells%20fargo&limit=3",
-      "description": "Live FDIC BankFind lookup of FDIC-insured institutions by name, certificate or state ($0.05). Official, free, public-domain US government data for AI agents and agentic commerce by Overload Studio. Stateless, zero data retention, zero patient data. Dual-rail x402: PayAI (Base, Solana) + Stripe Machine Payments.",
+      "url": "https://os.overloadstudio.ca/api/v1/fdic-bank?name=wells%20fargo&limit=3",
+      "description": "Look up FDIC-insured banks by name, certificate number or state. Compare institution names, active status, charter class, regulator, offices, assets and deposits. Asset and deposit figures are reported in thousands of US dollars. This lookup costs $0.05. See the free catalog at /api/v1/catalog for request examples.",
       "category": "Public & Gov Data",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -26160,8 +25564,8 @@
     {
       "id": "os-agent-data-api:/api/v1/sec-company?ticker=AAPL",
       "name": "Overload Studio Agentic Commerce Data API — SEC EDGAR company lookup ($0.05)",
-      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/sec-company?ticker=AAPL",
-      "description": "Live SEC EDGAR company lookup by ticker, CIK or name with recent 10-K/10-Q/8-K filings ($0.05). Official, free, public-domain US government data for AI agents and agentic commerce by Overload Studio. Stateless, zero data retention, zero patient data. Dual-rail x402: PayAI (Base, Solana) + Stripe Machine Payments.",
+      "url": "https://os.overloadstudio.ca/api/v1/sec-company?ticker=AAPL",
+      "description": "Find a public company in SEC EDGAR by ticker, CIK or company name. Returns the company identity, exchange listings, industry code, incorporation details and recent filings. Check other candidates when a name matches several issuers. This lookup costs $0.05. See the free catalog at /api/v1/catalog for request examples.",
       "category": "Public & Gov Data",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -26213,8 +25617,8 @@
     {
       "id": "os-agent-data-api:/api/v1/npi-provider?name=mayo%20clinic&state=MN&limit=3",
       "name": "Overload Studio Agentic Commerce Data API — CMS NPI Registry provider lookup ($0.05)",
-      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/npi-provider?name=mayo%20clinic&state=MN&limit=3",
-      "description": "Live CMS NPI Registry provider/organization lookup by NPI or name ($0.05). Official, free, public-domain US government data for AI agents and agentic commerce by Overload Studio. Stateless, zero data retention, zero patient data. Dual-rail x402: PayAI (Base, Solana) + Stripe Machine Payments.",
+      "url": "https://os.overloadstudio.ca/api/v1/npi-provider?name=mayo%20clinic&state=MN&limit=3",
+      "description": "Search the CMS NPI Registry by ten-digit NPI or provider name. Narrow a name search by state. Results identify the provider, enumeration type, status and primary specialty. The lookup uses public provider records and contains no patient data. This lookup costs $0.05. See the free catalog at /api/v1/catalog for request examples.",
       "category": "Public & Gov Data",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -26266,8 +25670,8 @@
     {
       "id": "os-agent-data-api:/api/v1/fda-recalls?type=drug&q=ibuprofen&limit=3",
       "name": "Overload Studio Agentic Commerce Data API — openFDA drug/device/food recall lookup ($0.05)",
-      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/fda-recalls?type=drug&q=ibuprofen&limit=3",
-      "description": "Live openFDA enforcement recall lookup for drugs, devices and food ($0.05). Official, free, public-domain US government data for AI agents and agentic commerce by Overload Studio. Stateless, zero data retention, zero patient data. Dual-rail x402: PayAI (Base, Solana) + Stripe Machine Payments.",
+      "url": "https://os.overloadstudio.ca/api/v1/fda-recalls?type=drug&q=ibuprofen&limit=3",
+      "description": "Find US FDA enforcement reports by product type and search term. Choose drug, device or food and supply q. Results include recall numbers, classification, firm, reason, dates and distribution details to help distinguish separate recall events. This lookup costs $0.05. See the free catalog at /api/v1/catalog for request examples.",
       "category": "Public & Gov Data",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -26319,8 +25723,8 @@
     {
       "id": "os-agent-data-api:/api/v1/hts-tariff?q=coffee&limit=5",
       "name": "Overload Studio Agentic Commerce Data API — USITC HTS tariff lookup ($0.05)",
-      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/hts-tariff?q=coffee&limit=5",
-      "description": "US Harmonized Tariff Schedule lookup by keyword or HTS code with duty rates ($0.05). Official, free, public-domain US government data for AI agents and agentic commerce by Overload Studio. Stateless, zero data retention, zero patient data. Dual-rail x402: PayAI (Base, Solana) + Stripe Machine Payments.",
+      "url": "https://os.overloadstudio.ca/api/v1/hts-tariff?q=coffee&limit=5",
+      "description": "Look up US tariff classifications by keyword or HTS code. Compare matching descriptions, units and general, special and column 2 duty rates. Use the full description to check how a specific entry fits under its parent classification. This lookup costs $0.05. See the free catalog at /api/v1/catalog for request examples.",
       "category": "Logistics & Freight",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -26373,8 +25777,8 @@
     {
       "id": "os-agent-data-api:/api/v1/cpsc-recalls?q=crib&limit=3",
       "name": "Overload Studio Agentic Commerce Data API — CPSC consumer product recall lookup ($0.05)",
-      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/cpsc-recalls?q=crib&limit=3",
-      "description": "Live CPSC SaferProducts consumer product recall lookup by keyword ($0.05). Official, free, public-domain US government data for AI agents and agentic commerce by Overload Studio. Stateless, zero data retention, zero patient data. Dual-rail x402: PayAI (Base, Solana) + Stripe Machine Payments.",
+      "url": "https://os.overloadstudio.ca/api/v1/cpsc-recalls?q=crib&limit=3",
+      "description": "Search US Consumer Product Safety Commission recalls by product keyword. Returns recall identifiers, dates, affected products, hazards, reported injuries and available remedies. Check model numbers before applying a notice to a particular item. This lookup costs $0.05. See the free catalog at /api/v1/catalog for request examples.",
       "category": "Public & Gov Data",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -26426,8 +25830,8 @@
     {
       "id": "os-agent-data-api:/api/v1/nhtsa-recalls?make=toyota&model=camry&year=2020",
       "name": "Overload Studio Agentic Commerce Data API — NHTSA vehicle recall lookup ($0.05)",
-      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/nhtsa-recalls?make=toyota&model=camry&year=2020",
-      "description": "Live NHTSA vehicle recall lookup by make, model and model year ($0.05). Official, free, public-domain US government data for AI agents and agentic commerce by Overload Studio. Stateless, zero data retention, zero patient data. Dual-rail x402: PayAI (Base, Solana) + Stripe Machine Payments.",
+      "url": "https://os.overloadstudio.ca/api/v1/nhtsa-recalls?make=toyota&model=camry&year=2020",
+      "description": "Find US vehicle safety recalls by make, model and model year. Each result includes the NHTSA campaign number, component, consequence, remedy and official notice link. A model match alone does not establish whether a specific VIN needs repair. This lookup costs $0.05. See the free catalog at /api/v1/catalog for request examples.",
       "category": "Travel & Mobility",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -26480,8 +25884,8 @@
     {
       "id": "os-agent-data-api:/api/v1/fema-flood?lat=25.7617&lon=-80.1918",
       "name": "Overload Studio Agentic Commerce Data API — FEMA NFHL flood zone lookup ($0.05)",
-      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/fema-flood?lat=25.7617&lon=-80.1918",
-      "description": "Live FEMA National Flood Hazard Layer flood zone lookup by latitude/longitude ($0.05). Official, free, public-domain US government data for AI agents and agentic commerce by Overload Studio. Stateless, zero data retention, zero patient data. Dual-rail x402: PayAI (Base, Solana) + Stripe Machine Payments.",
+      "url": "https://os.overloadstudio.ca/api/v1/fema-flood?lat=25.7617&lon=-80.1918",
+      "description": "Check a location against the FEMA National Flood Hazard Layer using latitude and longitude in decimal degrees. Returns flood zones, subtypes, special flood hazard flags, base flood elevations where available and identifiers for the source map. This lookup costs $0.05. See the free catalog at /api/v1/catalog for request examples.",
       "category": "Public & Gov Data",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -99905,8 +99309,8 @@
     {
       "id": "pw-agent-data-api:/api/v1/recall-check?query=peanut%20butter&limit=5",
       "name": "Overload Studio Physical-World Agent Data API — Universal Recall Check ($0.03)",
-      "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/recall-check?query=peanut%20butter&limit=5",
-      "description": "One normalized recall check across openFDA food, drug and device enforcement reports, CPSC consumer product recalls, and NHTSA vehicle recalls (by make/model/year or by VIN decoded through NHTSA vPIC) ($0.03). Official, free, public-record data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 7-rail x402: PayAI USDC (Base, Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54.",
+      "url": "https://pw.overloadstudio.ca/api/v1/recall-check?query=peanut%20butter&limit=5",
+      "description": "Check a product or brand by keyword, or supply a VIN or vehicle make, model and year. Compare FDA food, drug and device enforcement reports, CPSC product recalls and NHTSA vehicle recalls. Results include identifiers, dates, hazards, remedies, official links and the status of each source. Each lookup costs $0.03. See the free catalog at /api/v1/catalog.",
       "category": "IoT & Smart Home",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -99958,8 +99362,8 @@
     {
       "id": "pw-agent-data-api:/api/v1/carrier-trust?dot=44110",
       "name": "Overload Studio Physical-World Agent Data API — FMCSA Trucking Carrier Trust ($0.05)",
-      "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/carrier-trust?dot=44110",
-      "description": "US DOT FMCSA carrier check by USDOT number, MC/MX/FF docket or company name: operating authority status, insurance required vs on file, active insurance policies, out-of-service orders and trust flags ($0.05). Business entity fields only. Official, free, public-record data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 7-rail x402: PayAI USDC (Base, Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54.",
+      "url": "https://pw.overloadstudio.ca/api/v1/carrier-trust?dot=44110",
+      "description": "Look up a trucking company by USDOT number, docket or company name. The FMCSA records show operating authority, pending revocations and insurance on file against required coverage. Review the carrier identity and policy details before assigning a shipment. Each lookup costs $0.05. See the free catalog at /api/v1/catalog.",
       "category": "Logistics & Freight",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -100011,8 +99415,8 @@
     {
       "id": "pw-agent-data-api:/api/v1/corridor-status?airport=JFK&state=NY",
       "name": "Overload Studio Physical-World Agent Data API — Corridor Disruption & EV/Fuel Status ($0.03)",
-      "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/corridor-status?airport=JFK&state=NY",
-      "description": "Live disruption snapshot for an airport, US state or ZIP: FAA NAS ground delays and closures, NWS active weather alerts, AFDC EV charging station counts, EIA weekly diesel price and a low/moderate/high disruption level ($0.03). Official, free, public-record data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 7-rail x402: PayAI USDC (Base, Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54.",
+      "url": "https://pw.overloadstudio.ca/api/v1/corridor-status?airport=JFK&state=NY",
+      "description": "Check a US airport, state or ZIP code for travel disruptions. Results combine FAA delays, ground stops and closures with National Weather Service alerts and alternative fuel station data. Use airport=JFK with state=NY to compare airport conditions with alerts across New York. Each lookup costs $0.03. See the free catalog at /api/v1/catalog.",
       "category": "Travel & Mobility",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -100064,8 +99468,8 @@
     {
       "id": "pw-agent-data-api:/api/v1/vechain/provenance?block=best",
       "name": "Overload Studio Physical-World Agent Data API — VeChain Mainnet Provenance Reader ($0.02)",
-      "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/vechain/provenance?block=best",
-      "description": "Read-only decoder for VeChain Thor MAINNET (zero gas; nothing is signed or submitted): transaction clauses (with decoded data payloads), receipts and event logs by transaction id; block contents by number or 'best'; account state and recent contract events by address. Defaults to VeChain mainnet; add network=testnet to read VeChain Thor testnet ($0.02). Official, free, public-record data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 7-rail x402: PayAI USDC (Base, Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54.",
+      "url": "https://pw.overloadstudio.ca/api/v1/vechain/provenance?block=best",
+      "description": "Read a VeChain Thor mainnet block, transaction or account. Inspect transaction clauses, decoded payloads, receipts and event logs by transaction ID, or use block=best to inspect the latest block. The lookup is read only and requires no signing or gas from the caller. Each lookup costs $0.02. See the free catalog at /api/v1/catalog.",
       "category": "Logistics & Freight",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -100118,8 +99522,8 @@
     {
       "id": "pw-agent-data-api:/api/v1/vechain/proof-of-check?type=carrier&dot=44110",
       "name": "Overload Studio Physical-World Agent Data API — VeChain Mainnet Proof-of-Check Receipt ($0.05)",
-      "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/vechain/proof-of-check?type=carrier&dot=44110",
-      "description": "Runs a live recall check or FMCSA carrier trust check, builds a canonical verification receipt and its deterministic SHA-256 digest, and, once the x402 payment is verified and settled, anchors that digest on VeChain Thor MAINNET from the dedicated Overload Studio anchor wallet ($0.05). The paid response returns anchored_on_chain, anchor_tx_id and a VeChain Explorer link. Official, free, public-record data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 7-rail x402: PayAI USDC (Base, Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54.",
+      "url": "https://pw.overloadstudio.ca/api/v1/vechain/proof-of-check?type=carrier&dot=44110",
+      "description": "Request a recall or carrier check with type=recall and a product query or type=carrier and a USDOT number. Returns a verification receipt and its SHA-256 digest. The service attempts to anchor the digest on VeChain mainnet only after settlement. Check the anchor status before relying on it. Each lookup costs $0.05. See the free catalog at /api/v1/catalog.",
       "category": "Logistics & Freight",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -100172,8 +99576,8 @@
     {
       "id": "pw-agent-data-api:/api/v1/global-permits?city=panama-city",
       "name": "Overload Studio Physical-World Agent Data API — Global Building Permits ($0.05)",
-      "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/global-permits?city=panama-city",
-      "description": "Aggregate building-permit statistics for 50 cities and markets across North America (29 US and Canadian cities), South America (Buenos Aires, Bogota), Central America (Panama City), Europe (Paris, Lyon, Marseille, Toulouse, Bordeaux, Lille, Nice, Dublin, Galway, Limerick, Madrid, Riga), Asia (Hong Kong, Taipei, New Taipei) and Oceania (Melbourne, New South Wales, Sydney): totals, category, work-type and status breakdowns, district counts, monthly series and year-over-year change, each with coverage period, open licence and official source. Filter by city, country or region ($0.05). Free city list at /api/v1/global-permits/cities. Open-licence public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII (aggregate only). 7-rail x402: PayAI USDC (Base, Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54.",
+      "url": "https://pw.overloadstudio.ca/api/v1/global-permits?city=panama-city",
+      "description": "Compare building permit statistics for 50 cities and markets across the Americas, Europe, Asia and Oceania. Filter by city, country or region. Results include totals, work types, status breakdowns, monthly series and annual changes with licence and source. Aggregates only, with no personal data. Each lookup costs $0.05. See the free catalog at /api/v1/global-permits/cities.",
       "category": "Public & Gov Data",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -100225,8 +99629,8 @@
     {
       "id": "pw-agent-data-api:/api/v1/stellar/rwa-check?asset=BENJI",
       "name": "Overload Studio Physical-World Agent Data API — Stellar RWA & Issuer Verification ($0.03)",
-      "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/stellar/rwa-check?asset=BENJI",
-      "description": "Read-only verification of a Stellar asset and its issuer for AI agents: issuer compliance flags (auth_required, auth_revocable, auth_immutable, auth_clawback_enabled) with a plain-language compliance summary, trustline counts and supply distribution, and two-way SEP-1 stellar.toml domain verification with risk flags such as NO_HOME_DOMAIN, TOML_MISMATCH_OR_UNVERIFIED, POSSIBLE_SPOOFED_TICKER, AUTH_REQUIRED_KYC_GATED, CLAWBACK_ENABLED and ISSUER_CAN_FREEZE. Query a curated preset (?asset=BENJI), any classic asset (?code=USDC&issuer=G...), or a ticker (?code=BENJI) to rank its top issuers and spot spoofs ($0.03). Free preset catalog of 13 live-verified institutional assets (Franklin Templeton BENJI, Ondo USDY, Etherfuse CETES/USTRY, Circle USDC/EURC, ...) at /api/v1/stellar/rwa-assets. Official, free, public Stellar Horizon and stellar.toml data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 7-rail x402: PayAI USDC (Base, Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54.",
+      "url": "https://pw.overloadstudio.ca/api/v1/stellar/rwa-check?asset=BENJI",
+      "description": "Verify a Stellar asset by preset or asset code and issuer. Compare issuer permissions, domain records and asset declarations. Results explain authorization, revocation and clawback settings so you can review restrictions before creating a trustline. Each lookup costs $0.03. See the free catalog at /api/v1/stellar/rwa-assets.",
       "category": "Finance & Markets",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -100278,8 +99682,8 @@
     {
       "id": "pw-agent-data-api:/api/v1/xrpl/token-check?asset=RLUSD",
       "name": "Overload Studio Physical-World Agent Data API — XRPL Token & Issuer Risk Check ($0.03)",
-      "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/xrpl/token-check?asset=RLUSD",
-      "description": "Read-only risk check of an XRP Ledger issued token and its issuer for AI agents: issuer account flags (default_ripple, global_freeze, no_freeze, require_auth, allow_trustline_clawback, disallow_xrp, disable_master), decoded Domain with two-way /.well-known/xrp-ledger.toml verification, outstanding issued obligations from gateway_balances, risk flags (GLOBAL_FREEZE_ACTIVE, CLAWBACK_ENABLED, REQUIRE_AUTH_KYC_GATED, ISSUER_CAN_FREEZE, NO_DOMAIN, TOML_MISMATCH_OR_UNVERIFIED, POSSIBLE_SPOOFED_TICKER) and a plain-language trust summary. Curated presets: RLUSD, USDC, OUSG (see /api/v1/xrpl/rwa-assets). Official, free, public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: PayAI USDC (Base, Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "url": "https://pw.overloadstudio.ca/api/v1/xrpl/token-check?asset=RLUSD",
+      "description": "Review an XRP Ledger token by asset preset or currency and issuer. Check whether the issuer can freeze balances, require approval or claw back tokens. Results include issuer account settings, domain verification and risk flags to review before opening a trust line. Each lookup costs $0.03. See the free catalog at /api/v1/xrpl/rwa-assets.",
       "category": "Finance & Markets",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -100331,8 +99735,8 @@
     {
       "id": "pw-agent-data-api:/api/v1/solana/token-check?asset=PYUSD",
       "name": "Overload Studio Physical-World Agent Data API — Solana Token-2022 & SPL Mint Risk Check ($0.03)",
-      "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/solana/token-check?asset=PYUSD",
-      "description": "Read-only risk check of a Solana token mint for AI agents: token program (classic SPL Token vs Token-2022), mint authority, freeze authority, decimals and supply, and parsed Token-2022 extensions (permanent delegate, transfer hook, transfer fee config, default account state, non-transferable, confidential transfers, pausable, metadata), with risk flags (MINT_AUTHORITY_ACTIVE, FREEZE_AUTHORITY_ACTIVE, PERMANENT_DELEGATE_ENABLED, TRANSFER_HOOK_ENABLED, TRANSFER_FEE_ENABLED, NON_TRANSFERABLE, DEFAULT_ACCOUNT_FROZEN) and a plain-language trust summary. Curated presets: USDC, PYUSD, USDG, USDY, USDT, EURC (see /api/v1/solana/token-presets). Official, free, public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: PayAI USDC (Base, Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "url": "https://pw.overloadstudio.ca/api/v1/solana/token-check?asset=PYUSD",
+      "description": "Inspect a Solana mint by address or asset preset. Identify classic SPL Token or Token-2022, check supply and decimals, and review mint and freeze authorities. Parsed extensions highlight controls such as permanent delegates that may affect holders. Each lookup costs $0.03. See the free catalog at /api/v1/solana/token-presets.",
       "category": "Finance & Markets",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -100384,8 +99788,8 @@
     {
       "id": "pw-agent-data-api:/api/v1/vechain/notary?hash=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "name": "Overload Studio Physical-World Agent Data API — VeChain Mainnet Any-Hash Notary ($0.05)",
-      "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/vechain/notary?hash=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "description": "Agent Action & Approval Receipt Notary (zero PII, SHA-256 hash anchored on VeChain Mainnet for $0.05). Anchors any caller-supplied SHA-256 digest on VeChain Thor MAINNET as a tamper-evident timestamp/notary record, without the caller holding VTHO or a VeChain wallet. Pass hash=<64-hex SHA-256> (optional 0x or sha256: prefix) and an optional short label matching ^[A-Za-z0-9._-]{1,32}$ (e.g. invoice-hash, audit-log, agent-receipt). The label is returned in the JSON receipt only and is never written on chain. Only after a live x402 payment is verified and settled does the dedicated Overload Studio anchor wallet broadcast the anchor transaction (clause data = 'OLSN1' tag + 32-byte digest). The paid response returns anchored_on_chain, anchor_tx_id, explorer_url, anchor_wallet, payload_hex and notarized_at. Invalid requests return 400 with charged:false before any 402; unpaid, invalid or test-mode requests never write on-chain. Official, free, public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: PayAI USDC (Base, Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "url": "https://pw.overloadstudio.ca/api/v1/vechain/notary?hash=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "description": "Timestamp a SHA-256 hash on VeChain mainnet as tamper-evident proof, with no VeChain wallet or VTHO needed. Returns anchored_on_chain, anchor_tx_id, explorer_url and notarized_at. Pass hash as 64 hex digits and an optional label kept off chain. Nothing is written on chain unless payment settles. Each lookup costs $0.05. See the free catalog at /api/v1/catalog.",
       "category": "Logistics & Freight",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -100437,8 +99841,8 @@
     {
       "id": "pw-agent-data-api:/api/v1/energy/eu-grid?country=de",
       "name": "Overload Studio Physical-World Agent Data API — European Live Grid Mix & Wholesale Power Price ($0.03)",
-      "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/energy/eu-grid?country=de",
-      "description": "Latest public net electricity generation by fuel (solar, wind onshore/offshore, nuclear, fossil gas, hard coal, lignite, hydro, biomass and more) with total MW and renewable share, plus the current day-ahead wholesale price (EUR/MWh) where Energy-Charts licenses it CC BY 4.0, for European countries from Energy-Charts.info (Fraunhofer ISE), CC BY 4.0. country defaults to de; optional bzn overrides the bidding zone. Prices that Energy-Charts restricts to private/internal use are withheld. Supported countries and zones: /api/v1/energy/regions (free). Edge-cached 15 minutes. Official, free, public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: PayAI USDC (Base, Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "url": "https://pw.overloadstudio.ca/api/v1/energy/eu-grid?country=de",
+      "description": "Check European electricity generation by country with an optional bidding zone. Returns output by fuel, total megawatts, renewable share and day-ahead prices where redistribution is allowed. During outages a previous reading may be marked stale with its retrieval time. Each lookup costs $0.03. See the free catalog at /api/v1/energy/regions.",
       "category": "Public & Gov Data",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -100490,8 +99894,8 @@
     {
       "id": "pw-agent-data-api:/api/v1/energy/uk-grid",
       "name": "Overload Studio Physical-World Agent Data API — UK Live Grid Mix & Carbon Intensity ($0.02)",
-      "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/energy/uk-grid",
-      "description": "Current 30-minute Great Britain electricity generation mix (percent by fuel: nuclear, wind, solar, gas, coal, biomass, hydro, imports, other) with renewable and low-carbon shares, plus live carbon intensity (forecast, actual, index, gCO2/kWh) from the National Energy System Operator (NESO) Carbon Intensity API, CC BY 4.0. Optional region: national (default), a region id 1-18, or a region shortname such as london, scotland, north-west-england. Regions listed at /api/v1/energy/regions (free). Edge-cached 15 minutes. Official, free, public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: PayAI USDC (Base, Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "url": "https://pw.overloadstudio.ca/api/v1/energy/uk-grid",
+      "description": "Check the current half-hour electricity mix for Great Britain or specify a region such as London. Compare wind, solar, nuclear, gas, imports and other fuel shares with the renewable and low-carbon totals. Carbon intensity and the reporting period give context for each reading. Each lookup costs $0.02. See the free catalog at /api/v1/energy/regions.",
       "category": "Public & Gov Data",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -100543,8 +99947,8 @@
     {
       "id": "pw-agent-data-api:/api/v1/evm/token-check?chain=base&asset=USDC",
       "name": "Overload Studio Physical-World Agent Data API — EVM (Base & BNB Smart Chain) Pre-Trade Token Risk Check ($0.03)",
-      "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/evm/token-check?chain=base&asset=USDC",
-      "description": "Read-only pre-trade safety check of an ERC-20 / BEP-20 token on Base (eip155:8453) or BNB Smart Chain (eip155:56) for AI agents, run before buying or swapping: contract bytecode check (EOA or empty address = critical), EIP-1167 minimal proxy, EIP-1967 implementation/admin/beacon and ZeppelinOS upgradeable-proxy detection, ERC-20 name, symbol, decimals and totalSupply, owner()/getOwner() and paused(), canonical preset match and spoofed canonical symbol detection, with a deterministic risk_level (low, medium, high, critical) and risk_flags. Query chain=base|bsc with address=0x<40 hex> or asset=<preset> (see /api/v1/evm/token-presets, free). Advisory only. Stateless, zero data retention, zero PII. 8-rail x402: PayAI USDC (Base, Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "url": "https://pw.overloadstudio.ca/api/v1/evm/token-check?chain=base&asset=USDC",
+      "description": "Check an ERC-20 or BEP-20 token on Base or BNB Smart Chain before buying. Returns contract and proxy checks, name, symbol, decimals, supply, owner and paused status, spoofed-symbol detection, a risk level and risk flags. Use chain=base or chain=bsc with a contract address or asset=USDC. Each lookup costs $0.03. See the free catalog at /api/v1/evm/token-presets.",
       "category": "Finance & Markets",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -100596,8 +100000,8 @@
     {
       "id": "pw-agent-data-api:/api/v1/energy/us-grid",
       "name": "Overload Studio Physical-World Agent Data API — U.S. Real-Time Grid Demand & Fuel Mix (EIA) ($0.03)",
-      "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/energy/us-grid",
-      "description": "Latest hourly U.S. electricity demand and net generation (MW) plus the generation mix by fuel (natural gas, nuclear, wind, solar, coal, hydro, petroleum, storage, other, with shares %) for a U.S. balancing authority, from the U.S. Energy Information Administration (EIA) Form EIA-930 Hourly Electric Grid Monitor. region defaults to US48 (Lower 48); also ERCO/ERCOT, PJM, CISO/CAISO, MISO, NYIS/NYISO, ISNE/ISONE, SWPP/SPP. Optional hours (default 6, max 24). Supported regions: /api/v1/energy/regions (free). Official, free, public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: Coinbase CDP USDC on Base + PayAI USDC (Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "url": "https://pw.overloadstudio.ca/api/v1/energy/us-grid",
+      "description": "Look up US electricity demand and generation by balancing authority or region. Choose the number of hours to compare recent readings. Results show hourly demand, net generation and the share of each fuel in the mix, including gas, nuclear, wind and solar. Each lookup costs $0.03. See the free catalog at /api/v1/energy/regions.",
       "category": "Public & Gov Data",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -100650,8 +100054,8 @@
     {
       "id": "pw-agent-data-api:/api/v1/energy/us-nuclear",
       "name": "Overload Studio Physical-World Agent Data API — U.S. Nuclear Fleet Capacity & Outages (EIA/NRC) ($0.02)",
-      "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/energy/us-nuclear",
-      "description": "Latest daily U.S. nuclear fleet capacity, total outage MW and percent outage, recent daily fleet history, and the top current facility-level nuclear outages (plant, capacity MW, outage MW, percent outage), from EIA nuclear outages based on the U.S. NRC Power Reactor Status Report. Optional facility (EIA plant code or plant name) and limit (default 15, max 50). Official, free, public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: Coinbase CDP USDC on Base + PayAI USDC (Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "url": "https://pw.overloadstudio.ca/api/v1/energy/us-nuclear",
+      "description": "Review daily US nuclear capacity and outages. Set a limit for the largest facility outages or filter by plant. Results compare capacity with unavailable megawatts, show outage percentages and include recent fleet history for context on changes in supply. Each lookup costs $0.02. See the free catalog at /api/v1/energy/regions.",
       "category": "Public & Gov Data",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -100704,8 +100108,8 @@
     {
       "id": "pw-agent-data-api:/api/v1/energy/us-fuel",
       "name": "Overload Studio Physical-World Agent Data API — U.S. Weekly Crude Oil Stocks, Spot Prices & Natural Gas Storage (EIA) ($0.03)",
-      "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/energy/us-fuel",
-      "description": "Latest official weekly U.S. petroleum stocks (commercial crude excluding SPR, Strategic Petroleum Reserve, crude including SPR, total gasoline, distillate, crude and products) with week-over-week changes, latest daily WTI Cushing and Brent spot prices (USD/barrel), and weekly working natural gas in underground storage for the Lower 48 and East, Midwest, South Central, Mountain and Pacific regions with weekly changes, from the U.S. Energy Information Administration (EIA). Optional commodity: all (default), oil, gas. Official, free, public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: Coinbase CDP USDC on Base + PayAI USDC (Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "url": "https://pw.overloadstudio.ca/api/v1/energy/us-fuel",
+      "description": "Compare US oil and natural gas data by commodity or use commodity=all. Results include weekly commercial crude stocks, strategic reserves, gasoline and distillate inventories, WTI and Brent spot prices and gas storage. Check the reporting dates for each series. Each lookup costs $0.03. See the free catalog at /api/v1/energy/regions.",
       "category": "Public & Gov Data",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -100758,8 +100162,8 @@
     {
       "id": "pw-agent-data-api:/api/v1/hazards/seismic?region=world&min_magnitude=4.5&hours=24",
       "name": "Overload Studio Physical-World Agent Data API — Global Seismic & Geological Hazards ($0.02)",
-      "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/hazards/seismic?region=world&min_magnitude=4.5&hours=24",
-      "description": "Recent earthquakes worldwide or by region from USGS (magnitude, place, time, depth, tsunami flag, PAGER alert), plus active NOAA tsunami alerts and latest Tsunami Warning Center bulletins, USGS elevated U.S. volcanoes and the Smithsonian/USGS weekly global volcanic activity report. Defaults: region=world, min_magnitude=4.5, hours=24. Optional region, lat/lon/radius_km, min_magnitude, hours, limit. Free catalog: /api/v1/hazards/seismic/catalog. Zero PII. Official, free, public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: Coinbase CDP USDC on Base + PayAI USDC (Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "url": "https://pw.overloadstudio.ca/api/v1/hazards/seismic?region=world&min_magnitude=4.5&hours=24",
+      "description": "Find recent earthquakes worldwide or choose a region, minimum magnitude and time window. Results show USGS event locations, depth, time, magnitude and tsunami flags alongside active tsunami alerts and warning bulletins. Check individual source timestamps for freshness. Each lookup costs $0.02. See the free catalog at /api/v1/hazards/seismic/catalog.",
       "category": "Geo & Weather",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -100812,8 +100216,8 @@
     {
       "id": "pw-agent-data-api:/api/v1/marine/conditions?region=north-atlantic&limit=12",
       "name": "Overload Studio Physical-World Agent Data API — Ocean & Marine Conditions & Maritime Advisories ($0.03)",
-      "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/marine/conditions?region=north-atlantic&limit=12",
-      "description": "Latest ocean and marine observations from NOAA NDBC buoys and stations: sea-surface temperature, wave height, period and direction, wind, gusts, pressure and air temperature. Plus active NOAA/NWS marine warnings and advisories and NHC tropical cyclones. Default region=north-atlantic. Optional station, region/basin presets (gulf-of-mexico, north-pacific, english-channel, panama-caribbean), or lat/lon. Free catalog: /api/v1/marine/catalog. Zero PII. Official, free, public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: Coinbase CDP USDC on Base + PayAI USDC (Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "url": "https://pw.overloadstudio.ca/api/v1/marine/conditions?region=north-atlantic&limit=12",
+      "description": "Read recent marine observations by buoy station, region, basin or coordinates. Set a limit to control the number of stations. Compare sea surface temperature, wave height, direction and period with winds, gusts, pressure and air temperature where reported. Each lookup costs $0.03. See the free catalog at /api/v1/marine/catalog.",
       "category": "Geo & Weather",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -100866,8 +100270,8 @@
     {
       "id": "os-agent-data-api:/api/v1/domain-intel?domain=example.com",
       "name": "Overload Studio Agentic Commerce Data API — Domain, RDAP & DNS Intelligence ($0.02)",
-      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/domain-intel?domain=example.com",
-      "description": "Domain, RDAP & DNS intelligence: Pre-action domain check: RDAP registration age, registrar, creation/expiry dates and status flags, plus DNS A/AAAA, NS, MX, SPF, DMARC and DNSSEC, with a trust score. Private/internal hosts rejected. No contact PII. Official, free, public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: Coinbase CDP USDC on Base + PayAI USDC (Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "url": "https://os.overloadstudio.ca/api/v1/domain-intel?domain=example.com",
+      "description": "Check registration and DNS records for a public domain. Returns the registered domain, registrar, creation and expiry dates, registration status and DNS records. Use these details to compare the domain age and mail configuration with your expectations. This lookup costs $0.02. See the free catalog at /api/v1/catalog for request examples.",
       "category": "Developer & Infra",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -100920,8 +100324,8 @@
     {
       "id": "os-agent-data-api:/api/v1/tls-check?domain=example.com",
       "name": "Overload Studio Agentic Commerce Data API — TLS & Certificate Transparency Check ($0.02)",
-      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/tls-check?domain=example.com",
-      "description": "TLS & Certificate Transparency check: Certificate Transparency history for a domain (logged certificate count, issuers, newest/oldest certificates, SAN coverage) plus live HTTPS posture: HTTPS reachability, HTTP-to-HTTPS redirect, HSTS, CSP, X-Frame-Options, X-Content-Type-Options. Official, free, public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: Coinbase CDP USDC on Base + PayAI USDC (Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "url": "https://os.overloadstudio.ca/api/v1/tls-check?domain=example.com",
+      "description": "Review a public domain’s certificate history and TLS posture. Returns certificate transparency records, issuers, certificate dates, name coverage and a posture score with notes. Use the notes to understand which observations affected the score. This lookup costs $0.02. See the free catalog at /api/v1/catalog for request examples.",
       "category": "Developer & Infra",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -100974,8 +100378,8 @@
     {
       "id": "os-agent-data-api:/api/v1/ip-intel?ip=1.1.1.1",
       "name": "Overload Studio Agentic Commerce Data API — IP, ASN, BGP & Threat Intelligence ($0.02)",
-      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/ip-intel?ip=1.1.1.1",
-      "description": "IP, ASN, BGP & threat intelligence: Public IP lookup: announced BGP prefix, origin ASN and holder, registry block and RIR (RIPEstat), plus threat-list status from Spamhaus DROP, Tor exit list, abuse.ch Feodo Tracker and Emerging Threats. Private/reserved IPs rejected. Official, free, public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: Coinbase CDP USDC on Base + PayAI USDC (Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "url": "https://os.overloadstudio.ca/api/v1/ip-intel?ip=1.1.1.1",
+      "description": "Look up a public IPv4 or IPv6 address. Returns the announced routing prefix, originating autonomous systems, registry information and threat list checks. Use the prefix and network owner to distinguish a hosting network from a single address. This lookup costs $0.02. See the free catalog at /api/v1/catalog for request examples.",
       "category": "Developer & Infra",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -101028,8 +100432,8 @@
     {
       "id": "os-agent-data-api:/api/v1/url-check?url=https://x402search.com",
       "name": "Overload Studio Agentic Commerce Data API — URL Safety, Redirect Unwrap & Agent-Readiness ($0.02)",
-      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/url-check?url=https://x402search.com",
-      "description": "URL safety, redirect unwrap & agent-readiness: Unwraps a URL's redirect chain hop by hop (max 6, SSRF-checked each hop), reports final status and content type, checks robots.txt, llms.txt and /.well-known/x402 on the final origin, and checks SURBL and OpenPhish threat feeds. Official, free, public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: Coinbase CDP USDC on Base + PayAI USDC (Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "url": "https://os.overloadstudio.ca/api/v1/url-check?url=https://x402search.com",
+      "description": "Check a public HTTP or HTTPS URL before following it. Returns the redirect chain, final URL, response status and content type. Each hop is checked for private destinations. A limit flag identifies chains that continue beyond the allowed redirects. This lookup costs $0.02. See the free catalog at /api/v1/catalog for request examples.",
       "category": "Developer & Infra",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -101123,8 +100527,8 @@
     {
       "id": "pw-agent-data-api:/api/v1/water/global?lat=41.88&lon=-93.62&country=USA",
       "name": "Overload Studio Physical-World Agent Data API — Global Water, Aquifers & Drought Intelligence ($0.03)",
-      "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/water/global?lat=41.88&lon=-93.62&country=USA",
-      "description": "Global Water, Aquifers & Drought Intelligence: Global river discharge and flood anomaly (Open-Meteo GloFAS), 7-day precipitation vs FAO evapotranspiration moisture balance and root-zone soil moisture, World Bank national freshwater stress and renewable water per capita, plus USGS live streamflow and groundwater gauges in the US. Pass lat/lon and/or ISO country code. Free catalog: /api/v1/water/catalog. Zero PII. Official, free, public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: Coinbase CDP USDC on Base + PayAI USDC (Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "url": "https://pw.overloadstudio.ca/api/v1/water/global?lat=41.88&lon=-93.62&country=USA",
+      "description": "Check a location by latitude and longitude or request a national freshwater profile by country. Compare river discharge and flood anomalies with recent rainfall, evapotranspiration and soil moisture. National water stress indicators provide context for local readings. Each lookup costs $0.03. See the free catalog at /api/v1/water/catalog.",
       "category": "Geo & Weather",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -101177,8 +100581,8 @@
     {
       "id": "pw-agent-data-api:/api/v1/agriculture/global?lat=41.88&lon=-93.62&country=USA",
       "name": "Overload Studio Physical-World Agent Data API — Global Agriculture, Farmland Soil & Crop Intelligence ($0.03)",
-      "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/agriculture/global?lat=41.88&lon=-93.62&country=USA",
-      "description": "Global Agriculture, Farmland Soil & Crop Intelligence: Global farmland soil profile (ISRIC SoilGrids v2.0 pH, organic carbon, nitrogen, clay/sand/silt and USDA texture class), 14-day NASA POWER agroclimatology (temperature, precipitation, solar irradiance, root-zone wetness, GDD base 10C), live Open-Meteo soil moisture fallback, and World Bank national crop yield and arable land benchmarks. Free catalog: /api/v1/agriculture/catalog. Zero PII. Official, free, public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: Coinbase CDP USDC on Base + PayAI USDC (Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "url": "https://pw.overloadstudio.ca/api/v1/agriculture/global?lat=41.88&lon=-93.62&country=USA",
+      "description": "Review farmland conditions by latitude and longitude or request country benchmarks. The point profile combines soil pH, organic carbon, nitrogen and texture with recent temperature, rainfall, solar energy and growing degree days. Source status indicates gaps in coverage. Each lookup costs $0.03. See the free catalog at /api/v1/agriculture/catalog.",
       "category": "Geo & Weather",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -101231,8 +100635,8 @@
     {
       "id": "pw-agent-data-api:/api/v1/space/global?catnr=25544",
       "name": "Overload Studio Physical-World Agent Data API — Global Space Weather, Orbital & Satellite Debris ($0.03)",
-      "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/space/global?catnr=25544",
-      "description": "Global Space Weather, Orbital & Satellite Debris: Global space weather and orbital intelligence: NOAA SWPC R/S/G storm scales and 3-day forecast, planetary Kp index, GOES X-ray flare class, SWPC alerts, NASA DONKI CMEs and geomagnetic storms, and operational risk for GNSS/GPS accuracy, HF radio, satellite drag and power grids. CelesTrak/NORAD orbital elements for satellites and tracked debris by group, catalog number or name. Free catalog: /api/v1/space/catalog. Zero PII. Official, free, public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: Coinbase CDP USDC on Base + PayAI USDC (Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "url": "https://pw.overloadstudio.ca/api/v1/space/global?catnr=25544",
+      "description": "Review space weather or select a satellite by catalog number, name or orbital group. Results combine storm forecasts, Kp readings, solar flare activity and alerts with available orbital elements. Use catnr=25544 to inspect the International Space Station. Each lookup costs $0.03. See the free catalog at /api/v1/space/catalog.",
       "category": "Geo & Weather",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -101285,8 +100689,8 @@
     {
       "id": "os-agent-data-api:/api/v1/stellar/rwa-trust?preset=benji",
       "name": "Overload Studio Agentic Commerce Data API — Stellar RWA & Asset Issuer Trust ($0.02)",
-      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/stellar/rwa-trust?preset=benji",
-      "description": "Stellar RWA and asset issuer trust: Live Stellar issuer-trust check for an asset or RWA: issuer authorization, revocation and clawback flags, signer and master-key control, holder and supply metrics, SEP-1 stellar.toml domain match, and DEX liquidity versus XLM and Circle USDC, with a trust grade and risk flags. Official, free, public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: Coinbase CDP USDC on Base + PayAI USDC (Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "url": "https://os.overloadstudio.ca/api/v1/stellar/rwa-trust?preset=benji",
+      "description": "Review a Stellar asset by preset or by asset code and issuer. Returns issuer permissions, signer settings, home domain and asset verification details. Compare the issuer flags with the related check at https://pw.overloadstudio.ca/api/v1/stellar/rwa-check. This lookup costs $0.02. See the free catalog at /api/v1/catalog for request examples.",
       "category": "Finance & Markets",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -101339,8 +100743,8 @@
     {
       "id": "pw-agent-data-api:/api/v1/demographics/global?country=CAN",
       "name": "Overload Studio Physical-World Agent Data API — Global Population & Demographics (Market-Sizing Intelligence) ($0.03)",
-      "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/demographics/global?country=CAN",
-      "description": "Global Population & Demographics (Market-Sizing Intelligence): Population and demographic market-sizing for the world, World Bank regions, any country (ISO-2/ISO-3) or city: population, growth, density, urbanization, age structure, birth/death rates, fertility, life expectancy and GDP per capita (World Bank Open Data), city population from GeoNames via Open-Meteo, plus an interpolated live population and birth/death clock. Free catalog: /api/v1/demographics/catalog. Zero PII. Official, free, public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: Coinbase CDP USDC on Base + PayAI USDC (Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "url": "https://pw.overloadstudio.ca/api/v1/demographics/global?country=CAN",
+      "description": "Estimate population for a country, city, region or the world. Choose a country code such as CAN for national trends. Results include population growth, density, urbanization, age structure, fertility and birth and death rates where reported, with a population clock estimate. Each lookup costs $0.03. See the free catalog at /api/v1/demographics/catalog.",
       "category": "Geo & Weather",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -101393,8 +100797,8 @@
     {
       "id": "os-agent-data-api:/api/v1/food/global?barcode=3017620422003",
       "name": "Overload Studio Agentic Commerce Data API — Global Food Chain, Nutrition, Allergen & Commodity Intelligence ($0.02)",
-      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/food/global?barcode=3017620422003",
-      "description": "Global food chain, nutrition, allergen and commodity intelligence: Food-chain intelligence for agents: nutrition, allergens, traces, Nutri-Score, NOVA and Eco-Score by barcode or product name (Open Food Facts), US FDA food recall cross-check, and World Bank food production, cereal yield, food trade, inflation and undernourishment indicators by country. No parameters returns the global snapshot. Official, free, public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: Coinbase CDP USDC on Base + PayAI USDC (Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "url": "https://os.overloadstudio.ca/api/v1/food/global?barcode=3017620422003",
+      "description": "Look up food products by barcode or name, or supply a country for food statistics. Product records include nutrition, allergens, traces and available grading data. Name searches also include US FDA food recall matches for the supplied term. This lookup costs $0.02. See the free catalog at /api/v1/catalog for request examples.",
       "category": "Public & Gov Data",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -101447,8 +100851,8 @@
     {
       "id": "os-agent-data-api:/api/v1/mining/global?mineral=gold&country=CHN",
       "name": "Overload Studio Agentic Commerce Data API — Global Mining, Critical Minerals & Tokenized Metals RWA ($0.03)",
-      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/mining/global?mineral=gold&country=CHN",
-      "description": "Global mining, critical minerals and tokenized metals intelligence: USGS world mine production, reserves and top producers for gold, silver, platinum, palladium, diamonds, lithium, cobalt, copper, nickel, rare earths and iron ore; USGS coal and uranium production; World Bank mineral and coal rents and ores-and-metals trade by country; live tokenized gold and silver (PAXG, XAUT, KAU, KAG). No parameters returns the global overview. Official, free, public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: Coinbase CDP USDC on Base + PayAI USDC (Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "url": "https://os.overloadstudio.ca/api/v1/mining/global?mineral=gold&country=CHN",
+      "description": "Explore mineral production by mineral or country, or select a supported token. Returns USGS production tables, country indicators and source status where available. Use the country filter with a mineral to isolate a single producer in the table. This lookup costs $0.03. See the free catalog at /api/v1/catalog for request examples.",
       "category": "Geo & Weather",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -101501,8 +100905,8 @@
     {
       "id": "os-agent-data-api:/api/v1/crypto/stablecoin-health?symbol=USDC",
       "name": "Overload Studio Agentic Commerce Data API — Stablecoin Peg & Flow Health ($0.02)",
-      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/crypto/stablecoin-health?symbol=USDC",
-      "description": "Stablecoin peg and flow health check: Live stablecoin safety check before an agent moves funds: USD price, peg deviation in bps, peg status (healthy, watch, depegged), circulating supply, 24h and 7d mint or burn flows, top chain distribution and risk flags. Optional symbol such as USDC, USDT, RLUSD, PYUSD, DAI, USDE, FDUSD or EURC; no symbol returns the tracked overview. Public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: Coinbase CDP USDC on Base + PayAI USDC (Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "url": "https://os.overloadstudio.ca/api/v1/crypto/stablecoin-health?symbol=USDC",
+      "description": "Check a stablecoin by symbol or omit the symbol for an overview. Returns peg status, price deviation and circulation changes. The reference price and comparison method explain how the service evaluates assets with different target currencies. This lookup costs $0.02. See the free catalog at /api/v1/catalog for request examples.",
       "category": "Finance & Markets",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -101555,8 +100959,8 @@
     {
       "id": "os-agent-data-api:/api/v1/crypto/protocol-risk?protocol=aave",
       "name": "Overload Studio Agentic Commerce Data API — DeFi Protocol Hack/TVL Risk ($0.02)",
-      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/crypto/protocol-risk?protocol=aave",
-      "description": "DeFi protocol exploit and TVL risk check: Pre-deposit DeFi protocol risk check: current TVL, 1d, 7d and 30d TVL change, top chain concentration, audit status and links, matched historical hacks and exploits, plus a risk grade and risk flags. Optional protocol slug or name such as aave, uniswap, lido, curve-dex, makerdao, compound-v3, pendle or hyperliquid; no protocol returns featured protocols and recent hacks. Public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: Coinbase CDP USDC on Base + PayAI USDC (Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "url": "https://os.overloadstudio.ca/api/v1/crypto/protocol-risk?protocol=aave",
+      "description": "Review a DeFi protocol by slug or omit the filter for an overview. Returns total value locked, recent changes, chain exposure, audit information and exploit history. Check the source status before interpreting gaps in the incident history. This lookup costs $0.02. See the free catalog at /api/v1/catalog for request examples.",
       "category": "Finance & Markets",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -101609,8 +101013,8 @@
     {
       "id": "os-agent-data-api:/api/v1/crypto/gas-oracle",
       "name": "Overload Studio Agentic Commerce Data API — Multi-Rail Gas Oracle ($0.01)",
-      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/crypto/gas-oracle",
-      "description": "Multi-rail gas and congestion oracle: Live settlement fee and congestion check across Base, Ethereum, Arbitrum, Polygon, Solana, XRPL and Stellar so multi-rail agents can pick the cheapest rail. Returns gas or fee levels, estimated token transfer fee in USD, congestion level and the recommended cheapest rail. Optional chain; default all. Public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: Coinbase CDP USDC on Base + PayAI USDC (Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "url": "https://os.overloadstudio.ca/api/v1/crypto/gas-oracle",
+      "description": "Compare estimated token transfer fees and congestion across chains or select one chain. Returns fee estimates, a cost ranking and the cheapest available rail. Unavailable chains are listed separately and excluded from the ranking. This lookup costs $0.01. See the free catalog at /api/v1/catalog for request examples.",
       "category": "Finance & Markets",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -101663,8 +101067,8 @@
     {
       "id": "pw-agent-data-api:/api/v1/housing/global?country=USA",
       "name": "Overload Studio Physical-World Agent Data API — Global Housing & Real Estate Market Benchmarks ($0.03)",
-      "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/housing/global?country=USA",
-      "description": "Global Housing & Real Estate Market Benchmarks: Official housing and real estate market benchmarks: BIS residential property price indices (nominal and real, year-on-year change) for 60+ countries, US Census ACS 5-Year median home value, median gross rent, median household income, homeownership and vacancy for any US ZIP or state, derived price-to-income, rent-to-income and gross rental yield, plus World Bank macro context (GDP per capita, inflation, interest rates). Free catalog… Official, free, public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: Coinbase CDP USDC on Base + PayAI USDC (Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "url": "https://pw.overloadstudio.ca/api/v1/housing/global?country=USA",
+      "description": "Compare national property price trends or select a US state or ZIP code for local housing benchmarks. Results include nominal and inflation-adjusted price indices, annual changes and available Census estimates of home values, rent and affordability. Each lookup costs $0.03. See the free catalog at /api/v1/housing/catalog.",
       "category": "Geo & Weather",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -101717,8 +101121,8 @@
     {
       "id": "os-agent-data-api:/api/v1/pqc/readiness?chain=stellar",
       "name": "Overload Studio Agentic Commerce Data API — Blockchain & Wallet Post-Quantum Risk Oracle ($0.02)",
-      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/pqc/readiness?chain=stellar",
-      "description": "Blockchain and wallet post-quantum risk oracle: Post-quantum readiness for 11 blockchains (Stellar, Ethereum, Base, Arbitrum, Polygon, Avalanche, BSC, Bitcoin, Solana, XRPL, VeChain) with live Stellar protocol check, plus optional wallet check of quantum public-key exposure and signer readiness for Stellar, Bitcoin, EVM, XRPL, Solana and VeChain addresses. NIST FIPS 203/204/205 and CNSA 2.0 context. Optional chain and address; default all chains. Public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: Coinbase CDP USDC on Base + PayAI USDC (Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "url": "https://os.overloadstudio.ca/api/v1/pqc/readiness?chain=stellar",
+      "description": "Review blockchain readiness for post-quantum cryptography. Choose a chain, supply a public wallet address or omit both for a ranking. Returns readiness scores, grades, risk scores and wallet exposure when an address is supplied. This lookup costs $0.02. See the free catalog at /api/v1/catalog for request examples.",
       "category": "Finance & Markets",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -101771,8 +101175,8 @@
     {
       "id": "os-agent-data-api:/api/v1/pqc/tls-check?host=cloudflare.com",
       "name": "Overload Studio Agentic Commerce Data API — Post-Quantum TLS Check ($0.02)",
-      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/pqc/tls-check?host=cloudflare.com",
-      "description": "Post-quantum TLS check: Live TLS 1.3 post-quantum key-exchange check for a public website or API host: commercial hybrid PQC X25519MLKEM768 (RFC 10024), NSA CNSA 2.0 SecP384r1MLKEM1024, leaf certificate algorithm, key bits and expiry, plus a CNSA 2.0 status and readiness grade. Required host, e.g. cloudflare.com. Public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: Coinbase CDP USDC on Base + PayAI USDC (Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "url": "https://os.overloadstudio.ca/api/v1/pqc/tls-check?host=cloudflare.com",
+      "description": "Check a public hostname on port 443 for TLS 1.3 and hybrid post-quantum key exchange support. Returns reachability, protocol support and individual negotiation results. Supply the hostname alone, without a URL path or an IP address. This lookup costs $0.02. See the free catalog at /api/v1/catalog for request examples.",
       "category": "Finance & Markets",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -101825,8 +101229,8 @@
     {
       "id": "os-agent-data-api:/api/v1/corporate/filings?ticker=NVDA",
       "name": "Overload Studio Agentic Commerce Data API — Global Corporate Financials, 8-K/6-K Events, Reserve Filings & Insider Trades ($0.03)",
-      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/corporate/filings?ticker=NVDA",
-      "description": "Global corporate financials, 8-K/6-K events, reserve filings and insider trades: SEC EDGAR company intelligence for agents: latest XBRL financials (revenue, net income, operating cash flow, cash, total debt, diluted EPS; US-GAAP and IFRS 20-F/40-F filers), recent 10-K/10-Q/20-F/40-F reports, 8-K and 6-K material events with item labels, Form 3/4/5 insider filings and Form 144 notices, energy and mining reserve-disclosure filings, plus GLEIF global legal-entity identity (including non-US companies). Query by ticker, CIK, company name or LEI, e.g. ?ticker=NVDA. Free catalog: /api/v1/corporate/catalog. Official, free, public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: Coinbase CDP USDC on Base + PayAI USDC (Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "url": "https://os.overloadstudio.ca/api/v1/corporate/filings?ticker=NVDA",
+      "description": "Find corporate filings by ticker, CIK or company name. Returns SEC company information, filing details and available legal entity matches from GLEIF. Check the response mode to identify searches that returned only legal entity records. This lookup costs $0.03. See the free catalog at /api/v1/catalog for request examples.",
       "category": "Finance & Markets",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -101879,8 +101283,8 @@
     {
       "id": "os-agent-data-api:/api/v1/pharma/safety?query=semaglutide",
       "name": "Overload Studio Agentic Commerce Data API — Global Clinical Trials & FDA/Health Canada Drug & Device Recalls ($0.02)",
-      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/pharma/safety?query=semaglutide",
-      "description": "Global clinical trials and FDA/Health Canada drug and device recalls: US FDA drug and device recalls (Class I/II/III), Health Canada drug and device recalls and safety alerts, FDA drug shortages, and ClinicalTrials.gov studies across 220+ countries with NCT ID, status, phase, sponsor, conditions, interventions, countries and primary completion date. Optional query, drug, condition, sponsor, country, focus and limit, e.g. ?query=semaglutide; no term returns recent recalls. Free catalog: /api/v1/pharma/catalog. Official, free, public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: Coinbase CDP USDC on Base + PayAI USDC (Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "url": "https://os.overloadstudio.ca/api/v1/pharma/safety?query=semaglutide",
+      "description": "Search medicine safety records by keyword, drug, condition or sponsor. Returns applicable recall, shortage and clinical trial records with source availability. Filter by country or focus to narrow the search and check dates on individual reports. This lookup costs $0.02. See the free catalog at /api/v1/catalog for request examples.",
       "category": "Public & Gov Data",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -101933,8 +101337,8 @@
     {
       "id": "pw-agent-data-api:/api/v1/vehicles/recalls?make=FORD&model=F-150&year=2024",
       "name": "Overload Studio Physical-World Agent Data API — Vehicle & Heavy-Truck Recalls & Safety ($0.02)",
-      "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/vehicles/recalls?make=FORD&model=F-150&year=2024",
-      "description": "Vehicle and heavy-truck recalls and safety intelligence from official sources: NHTSA recalls (campaign, component, hazard, remedy, park-it / park-outside flags), NHTSA owner-complaint aggregates (counts, crash, fire, injury and death counts, top components), NHTSA NCAP star safety ratings, and Transport Canada safety recalls with details. Query by make/model/year (default FORD F-150 2024) or by optional 17-character VIN decoded through NHTSA vPIC. Free catalog: /api/v1/vehicles/catalog. Official, free, public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: Coinbase CDP USDC on Base + PayAI USDC (Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "url": "https://pw.overloadstudio.ca/api/v1/vehicles/recalls?make=FORD&model=F-150&year=2024",
+      "description": "Check a vehicle or heavy truck by make, model and model year. Review NHTSA recall campaigns, affected components, hazards, remedies and instructions to park outside or stop driving. Results include complaint totals and available safety ratings without personal data. Each lookup costs $0.02. See the free catalog at /api/v1/vehicles/catalog.",
       "category": "Travel & Mobility",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -101987,8 +101391,8 @@
     {
       "id": "pw-agent-data-api:/api/v1/un/global-intel?country=global",
       "name": "Overload Studio Physical-World Agent Data API — UN Global Crisis, Health & Macro Intelligence ($0.03)",
-      "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/un/global-intel?country=global",
-      "description": "Global and country-level crisis, displacement, health and macro intelligence: GDACS disaster alerts (UN OCHA / European Commission JRC, NASA EONET fallback), UNHCR refugee and displacement statistics, WHO Global Health Observatory indicators (life expectancy, mortality, immunization) and World Bank / UN SDG-aligned macro indicators (GDP growth, inflation, population, government debt, poverty). Optional country (ISO-3 or name, default global), focus (all, crises, displacement, health, macro) and limit. Free catalog: /api/v1/un/catalog. Official, free, public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: Coinbase CDP USDC on Base + PayAI USDC (Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "url": "https://pw.overloadstudio.ca/api/v1/un/global-intel?country=global",
+      "description": "Choose a country or use country=global for a snapshot of disasters, displacement, health and economic conditions. Filter by focus to narrow the response. Results include disaster alerts, refugee statistics and available national indicators with source dates. Each lookup costs $0.03. See the free catalog at /api/v1/un/catalog.",
       "category": "Public & Gov Data",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -102041,8 +101445,8 @@
     {
       "id": "os-agent-data-api:/api/v1/payments/iso20022-validate?iban=DE89370400440532013000&bic=DEUTDEFF&currency=EUR",
       "name": "Overload Studio Agentic Commerce Data API — ISO 20022 / FedNow / Cross-Border Payment Validation ($0.02)",
-      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/payments/iso20022-validate?iban=DE89370400440532013000&bic=DEUTDEFF&currency=EUR",
-      "description": "ISO 20022, FedNow and cross-border payment validation: checks ISO 20022 XML payment messages (pacs.008, pain.001, camt.053) for well-formedness and required fields via GET ?xml= or POST body (max 64 KiB, never stored); IBAN checksums (ISO 13616), BIC/SWIFT format (ISO 9362, format only, not SWIFT directory membership), ISO 4217 currency codes, LEI format/checksum with GLEIF lookup or legal-name search, and the Federal Reserve public FedNow participant list by institution name (the public list has no routing numbers). No parameters returns a documented sample validation. Free catalog: /api/v1/payments/catalog. Official, free, public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: Coinbase CDP USDC on Base + PayAI USDC (Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "url": "https://os.overloadstudio.ca/api/v1/payments/iso20022-validate?iban=DE89370400440532013000&bic=DEUTDEFF&currency=EUR",
+      "description": "Validate payment identifiers or submit an ISO 20022 message for structural checks. Returns format and checksum results, currency details and validation issues. A valid format does not confirm directory membership or guarantee acceptance by a bank. This lookup costs $0.02. See the free catalog at /api/v1/catalog for request examples.",
       "category": "Finance & Markets",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -102095,8 +101499,8 @@
     {
       "id": "pw-agent-data-api:/api/v1/central-banks/global?country=CAN",
       "name": "Overload Studio Physical-World Agent Data API — Global Central Banks, Official FX & Remittance Corridors ($0.03)",
-      "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/central-banks/global?country=CAN",
-      "description": "Global central banks, official FX and remittance corridors: central bank policy rates and effective exchange rates from the BIS (about 40 central banks), official reference FX rates from the ECB, Bank of Canada Valet, Federal Reserve H.10 (via FRED) and IMF Exchange Rates, plus World Bank remittance cost averages and personal remittances. Optional country (ISO-2, ISO-3 or name, default global), focus (all, policy, fx, eer, remittances), currencies and limit. Free catalog: /api/v1/central-banks/catalog. Official, free, public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: Coinbase CDP USDC on Base + PayAI USDC (Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "url": "https://pw.overloadstudio.ca/api/v1/central-banks/global?country=CAN",
+      "description": "Compare central bank policy rates and effective exchange rates across economies or choose a country such as CA. Results include BIS series and official reference exchange rates where available. Use the observation dates to distinguish current figures from earlier releases. Each lookup costs $0.03. See the free catalog at /api/v1/central-banks/catalog.",
       "category": "Finance & Markets",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -102149,8 +101553,8 @@
     {
       "id": "pw-agent-data-api:/api/v1/reserves/bullion?country=USA",
       "name": "Overload Studio Physical-World Agent Data API — Currency in Circulation, Central Bank Reserves & Precious-Metals Mining ($0.03)",
-      "url": "https://pw-agent-data-api.mechatomic1.workers.dev/api/v1/reserves/bullion?country=USA",
-      "description": "Currency in circulation, central bank reserves and precious-metals mining: US currency in circulation (Federal Reserve weekly total and annual value by denomination), official gold and foreign-exchange reserves (IMF International Liquidity and World Bank total reserves), and USGS Mineral Commodity Summaries gold, silver and platinum mine production. Not a live spot-price feed. Optional country (default USA, or global), metal (all, gold, silver, platinum), focus (all, circulation, reserves, mining) and limit. Free catalog: /api/v1/reserves/catalog. Official, free, public data for AI agents by Overload Studio. Stateless, zero data retention, zero PII. 8-rail x402: Coinbase CDP USDC on Base + PayAI USDC (Solana, Polygon, Arbitrum, Avalanche, BNB Chain) + XRPL mainnet RLUSD via t54 + Stellar mainnet USDC via OpenZeppelin.",
+      "url": "https://pw.overloadstudio.ca/api/v1/reserves/bullion?country=USA",
+      "description": "Check official reserves by country or compare gold holdings worldwide. Results include available gold volume in fine troy ounces, foreign exchange reserves and mining data. Use country=USA for US currency in circulation and annual values by denomination. Each lookup costs $0.03. See the free catalog at /api/v1/reserves/catalog.",
       "category": "Finance & Markets",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -102203,8 +101607,8 @@
     {
       "id": "os-agent-data-api:/api/v1/security/x402-audit",
       "name": "Overload Studio Agentic Commerce Data API — x402 Endpoint Security Auditor ($0.05)",
-      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/security/x402-audit?url=https%3A%2F%2Fos.overloadstudio.ca%2Fapi%2Fv1%2Fpayments%2Fiso20022-validate",
-      "description": "Passive x402 endpoint security audit: checks HTTP 402 compliance, PAYMENT-REQUIRED header vs JSON body parity, version/scheme/amount/timeout validity, EVM payTo consistency, official USDC/RLUSD asset contracts, facilitator URLs, Solana extra.feePayer, Coinbase Bazaar hijack signals, HTTPS/HSTS/security headers, CORS misconfigurations, server version disclosure, and PQC TLS hybrid key exchange. Returns 0-100 score, findings, and exact code/header fixes. Stateless, zero data retention.",
+      "url": "https://os.overloadstudio.ca/api/v1/security/x402-audit?url=https%3A%2F%2Fos.overloadstudio.ca%2Fapi%2Fv1%2Fpayments%2Fiso20022-validate",
+      "description": "Review a public x402 endpoint by URL. Returns the observed HTTP status, payment version, accepted networks, a score and individual findings. Use the findings to check payment metadata and configuration before integrating the endpoint. This lookup costs $0.05. Try the free quick scan at /api/v1/security/quick-scan.",
       "category": "Developer & Infra",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -102257,8 +101661,8 @@
     {
       "id": "os-agent-data-api:/api/v1/security/dependency-audit",
       "name": "Overload Studio Agentic Commerce Data API — Software Dependency Vulnerability Auditor (OSV.dev) ($0.03)",
-      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/security/dependency-audit?packages=npm:lodash@4.17.15",
-      "description": "Audit software dependencies against Google OSV.dev: POST package.json, package-lock.json (capped at 256 KB / 250 packages), requirements.txt, or JSON list, or pass GET ?packages=. Returns CVE/GHSA IDs, severity, summaries, minimum fixed versions, and exact npm/pip upgrade commands. Stateless, zero data retention.",
+      "url": "https://os.overloadstudio.ca/api/v1/security/dependency-audit?packages=npm:lodash@4.17.15",
+      "description": "Check package names and versions or submit a dependency manifest. Returns the detected input format, package count, affected dependencies and vulnerability findings. Include exact versions so the report can distinguish affected releases. This lookup costs $0.03. Try the free quick scan at /api/v1/security/quick-scan.",
       "category": "Developer & Infra",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -102311,8 +101715,8 @@
     {
       "id": "os-agent-data-api:/api/v1/security/wallet-poisoning",
       "name": "Overload Studio Agentic Commerce Data API — Base USDC Wallet Address-Poisoning Detector ($0.03)",
-      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/security/wallet-poisoning?address=0x8C89E4B26eEd83fDea9618745530F510B08Cf665&chain=base",
-      "description": "Scan recent incoming Base USDC Transfer logs for an EVM wallet via keyless public RPC to detect address-poisoning attacks: tiny dust or 0-value transfers, vanity lookalike senders matching first and last 4-6+ hex characters of real counterparties, and batched contract poisoning transactions. Returns each suspicious sender, imitated address, tx hash, timestamp, and fix guidance. Stateless, zero data retention.",
+      "url": "https://os.overloadstudio.ca/api/v1/security/wallet-poisoning?address=0x8C89E4B26eEd83fDea9618745530F510B08Cf665&chain=base",
+      "description": "Review a public Base address for possible address poisoning in USDC transfers. Returns the number of blocks and transfers reviewed, suspicious event counts and findings. Compare addresses in full before relying on a transaction history entry. This lookup costs $0.03. Try the free quick scan at /api/v1/security/quick-scan.",
       "category": "Finance & Markets",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -102365,8 +101769,8 @@
     {
       "id": "os-agent-data-api:/api/v1/security/full-report",
       "name": "Overload Studio Agentic Commerce Data API — Human-Facing Full Security Audit Report ($9.00)",
-      "url": "https://os-agent-data-api.mechatomic1.workers.dev/api/v1/security/full-report?mode=x402&url=https%3A%2F%2Fos.overloadstudio.ca%2Fapi%2Fv1%2Fpayments%2Fiso20022-validate",
-      "description": "Full human-facing security audit report ($9 USDC one-time, all 8 rails) powering https://x402search.com/security-check/. Supports mode=x402, mode=deps, or mode=wallet and returns every finding with plain-English explanation, exact code/config fixes, upgrade commands, and printable PDF report metadata. Stateless, zero data retention.",
+      "url": "https://os.overloadstudio.ca/api/v1/security/full-report?mode=x402&url=https%3A%2F%2Fos.overloadstudio.ca%2Fapi%2Fv1%2Fpayments%2Fiso20022-validate",
+      "description": "Full Security Check report for one x402 endpoint, dependency manifest or Base wallet. Returns every finding with a plain-English explanation, exact code or config fixes, upgrade commands and printable report metadata. Choose mode=x402, deps or wallet and provide the matching URL, packages or address. This lookup costs $9.00. Try the free quick scan at /api/v1/security/quick-scan.",
       "category": "Developer & Infra",
       "listed_by": "PayAI",
       "listed_method": "GET",
@@ -102415,1004 +101819,121 @@
         "x402"
       ],
       "slug": "overload-studio-agentic-commerce-data-api-human-facing-full-security-audit-report-9-00"
+    },
+    {
+      "id": "x402search:/api/v1/search",
+      "name": "x402search API Search",
+      "url": "https://x402search.com/api/v1/search?q=ofac-sanctions&verified=true&limit=1",
+      "description": "Search 1,500+ pay-per-call x402 APIs for AI agents. Filter by keyword, category, network, facilitator, maximum price, compatible wallet and live-verified 402 status. Returns matching endpoints with URL, price, networks, verification status and latency. Each search costs $0.01. The full index at /api/v1/index is free.",
+      "category": "Search & Scraping",
+      "listed_by": "Other",
+      "listed_method": "GET",
+      "own_service": true,
+      "featured": true,
+      "own_paid": true,
+      "probe_method": "GET",
+      "payment_sent": false,
+      "http_status": 402,
+      "content_type": "application/json",
+      "latency_ms": 74,
+      "verified_402": true,
+      "verified_at": "2027-01-01T01:18:34.910411Z",
+      "x402_version": 2,
+      "parse_source": "body",
+      "price_usdc": 0.01,
+      "networks": [
+        "eip155:8453",
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+        "eip155:137",
+        "eip155:42161",
+        "eip155:43114",
+        "eip155:56",
+        "xrpl:0",
+        "stellar:pubnet"
+      ],
+      "schemes": [
+        "exact"
+      ],
+      "advertised_rails": [
+        "coinbase_cdp",
+        "payai",
+        "xrpl_t54",
+        "stellar_oz"
+      ],
+      "facilitator": "CDP",
+      "note": null,
+      "compatible_wallets": [
+        "privy",
+        "binance-baw",
+        "ows",
+        "coinbase",
+        "stellar-oz"
+      ],
+      "protocols": [
+        "x402"
+      ],
+      "slug": "x402search-api-search"
+    },
+    {
+      "id": "x402search:/api/v1/trust-check",
+      "name": "x402search Endpoint Trust Oracle",
+      "url": "https://x402search.com/api/v1/trust-check?url=https%3A%2F%2Fos.overloadstudio.ca%2Fapi%2Fv1%2Fofac-sanctions",
+      "description": "Check an x402 endpoint before sending payment. Pass a public HTTPS endpoint as url or provide an endpoint id from the index. Returns a trust score, grade, warnings, HTTP status, latency, supported rails and payment schema checks. The probe sends no payment to the target. Each check costs $0.01. Find endpoint IDs in the free /api/v1/index.",
+      "category": "Developer & Infra",
+      "listed_by": "Other",
+      "listed_method": "GET",
+      "own_service": true,
+      "featured": true,
+      "own_paid": true,
+      "probe_method": "GET",
+      "payment_sent": false,
+      "http_status": 402,
+      "content_type": "application/json",
+      "latency_ms": 156,
+      "verified_402": true,
+      "verified_at": "2027-01-01T01:18:35.077418Z",
+      "x402_version": 2,
+      "parse_source": "body",
+      "price_usdc": 0.01,
+      "networks": [
+        "eip155:8453",
+        "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
+        "eip155:137",
+        "eip155:42161",
+        "eip155:43114",
+        "eip155:56",
+        "xrpl:0",
+        "stellar:pubnet"
+      ],
+      "schemes": [
+        "exact"
+      ],
+      "advertised_rails": [
+        "coinbase_cdp",
+        "payai",
+        "xrpl_t54",
+        "stellar_oz"
+      ],
+      "facilitator": "CDP",
+      "note": null,
+      "compatible_wallets": [
+        "privy",
+        "binance-baw",
+        "ows",
+        "coinbase",
+        "stellar-oz"
+      ],
+      "protocols": [
+        "x402"
+      ],
+      "slug": "x402search-endpoint-trust-oracle"
     }
   ],
-  "cc56_multichain": {
-    "merged_at": "2026-12-24T21:50:48.393Z",
-    "before": {
-      "endpoints": 636,
-      "verified": 565
-    },
-    "added_live_verified": 12329,
-    "reprobe_changes": {
-      "refreshed": 627,
-      "lost_verification": 2,
-      "gained_verification": 0
-    },
-    "policy": "read-only GET, 5 s timeout, no payment headers, payments_sent 0; only live-verified 402 endpoints added",
-    "worker_index": {
-      "built_at": "2026-12-24T22:26:27.659Z",
-      "full_dataset_backup": "data/verified-index-full-backup.json",
-      "full_dataset_endpoints": 12965,
-      "full_dataset_live_verified_402": 12894,
-      "kept_from_previous_636_set": 636,
-      "added_new_multichain_live_verified": 520,
-      "selection": "all earlier 636 endpoints (refreshed) + all own endpoints; new live-verified endpoints chosen round-robin across Stellar, XRPL, Algorand, Hedera, Polygon, Arbitrum, Avalanche, Celo, BNB, Optimism x 6 categories, max 6 endpoints per host, excluding names that would change an existing endpoint slug"
-    }
-  },
-  "cc57_physical_world": {
-    "applied_at": "2026-12-26T15:12:02.563Z",
-    "before": {
-      "endpoints": 1156,
-      "verified": 1085
-    },
-    "reclassified_existing": 36,
-    "added_live_verified": 391,
-    "added_from_backup": 299,
-    "added_newly_discovered": 92,
-    "probe_policy": "read-only GET, 5 s timeout, no payment headers, zero payments"
-  },
-  "cc59_pw_agent_data_api": {
-    "applied_at": "2026-12-26T16:23:50.894Z",
-    "before": {
-      "endpoints": 1547,
-      "verified": 1476
-    },
-    "added_live_verified": 5,
-    "probe_policy": "read-only GET, no payment headers, zero payments"
-  },
-  "cc60_global_permits": {
-    "applied_at": "2026-12-26T17:47:27.613Z",
-    "before": {
-      "endpoints": 1552,
-      "verified": 1481
-    },
-    "added_live_verified": 1,
-    "updated": "VeChain Provenance Reader renamed to VeChain Mainnet (existing slug pinned via slug_override)",
-    "probe_policy": "read-only GET, no payment headers, zero payments"
-  },
-  "cc65_stellar_rwa": {
-    "applied_at": "2026-12-26T21:02:50.152Z",
-    "before": {
-      "endpoints": 1553,
-      "verified": 1482
-    },
-    "added_live_verified": 1,
-    "added": "pw-agent-data-api:/api/v1/stellar/rwa-check?asset=BENJI",
-    "category": "Finance & Markets",
-    "probe_policy": "read-only GET, no payment headers, zero payments"
-  },
-  "cc66_six_rails": {
-    "applied_at": "2026-12-26T21:06:46.057544+00:00",
-    "updated_own_entries": 16,
-    "networks": [
-      "eip155:8453",
-      "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
-      "eip155:137",
-      "eip155:42161",
-      "eip155:43114",
-      "eip155:56"
-    ],
-    "note": "pw-agent-data-api and os-agent-data-api own paid entries updated to 6 PayAI rails; x402search has no own entry in the index"
-  },
-  "cc67_xrpl_rail": {
-    "applied_at": "2026-12-26T22:31:17.013129+00:00",
-    "updated_own_entries": 16,
-    "network": "xrpl:0",
-    "asset": "RLUSD",
-    "facilitator": "https://xrpl-facilitator-mainnet.t54.ai",
-    "pay_to": "rKJx581L7cHnLGJLnEgmc6n5p19napeQ7y",
-    "note": "own pw/os paid entries updated to 7 rails after live 402 verification"
-  },
-  "cc68_stellar_rail": {
-    "applied_at": "2026-12-26T22:35:33.825648+00:00",
-    "updated_own_entries": 16,
-    "network": "stellar:pubnet",
-    "asset": "USDC",
-    "asset_contract": "CCW67TSZV3SSS2HXMBQ5JFGCKJNXKZM7UQUWUZPUTHXSTZLEO7SJMI75",
-    "issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
-    "facilitator": "https://channels.openzeppelin.com/x402",
-    "pay_to": "GCZS3H7TRO6KW3Q2JWRIQN5U6T54S7ZOABPUNI3IOZ4HGIHK745LJN22",
-    "note": "own pw/os paid entries updated to 8 rails for Stellar mainnet USDC (rail #8)"
-  },
-  "cc75_bazaar_schema_and_pw_routes": {
-    "applied_at": "2026-12-27T00:25:05.902Z",
-    "before": {
-      "endpoints": 1554,
-      "verified": 1483
-    },
-    "added": [
-      "pw-agent-data-api:/api/v1/xrpl/token-check?asset=RLUSD",
-      "pw-agent-data-api:/api/v1/solana/token-check?asset=PYUSD",
-      "pw-agent-data-api:/api/v1/vechain/notary?hash=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    ],
-    "probe_policy": "read-only GET, no payment headers, zero payments"
-  },
-  "cc79_global_energy": {
-    "applied_at": "2026-12-27T16:40:48.559Z",
-    "before": {
-      "endpoints": 1557,
-      "verified": 1486
-    },
-    "added": [
-      "pw-agent-data-api:/api/v1/energy/eu-grid?country=de",
-      "pw-agent-data-api:/api/v1/energy/uk-grid"
-    ],
-    "probe_policy": "read-only GET, no payment headers, zero payments"
-  },
-  "cc80_evm_token_check": {
-    "applied_at": "2026-12-27T17:26:58.411880Z",
-    "before": {
-      "endpoints": 1559,
-      "verified": 1488
-    },
-    "added": [
-      "pw-agent-data-api:/api/v1/evm/token-check?chain=base&asset=USDC"
-    ],
-    "probe_policy": "read-only GET, no payment headers, zero payments"
-  },
-  "cc82_global_energy_wave2": {
-    "applied_at": "2026-12-27T18:22:13.864559Z",
-    "before": {
-      "endpoints": 1560,
-      "verified": 1489
-    },
-    "added": [
-      "pw-agent-data-api:/api/v1/energy/us-grid",
-      "pw-agent-data-api:/api/v1/energy/us-nuclear",
-      "pw-agent-data-api:/api/v1/energy/us-fuel"
-    ],
-    "probe_policy": "read-only GET, no payment headers, zero payments",
-    "probes": [
-      {
-        "path": "/api/v1/energy/us-grid",
-        "status": 402,
-        "latency_ms": 110,
-        "rails": 8,
-        "base_rail": "coinbase_cdp",
-        "amount": 30000,
-        "bazaar": true,
-        "advertised_rails": [
-          "coinbase_cdp",
-          "payai"
-        ],
-        "ok": true
-      },
-      {
-        "path": "/api/v1/energy/us-nuclear",
-        "status": 402,
-        "latency_ms": 124,
-        "rails": 8,
-        "base_rail": "coinbase_cdp",
-        "amount": 20000,
-        "bazaar": true,
-        "advertised_rails": [
-          "coinbase_cdp",
-          "payai"
-        ],
-        "ok": true
-      },
-      {
-        "path": "/api/v1/energy/us-fuel",
-        "status": 402,
-        "latency_ms": 142,
-        "rails": 8,
-        "base_rail": "coinbase_cdp",
-        "amount": 30000,
-        "bazaar": true,
-        "advertised_rails": [
-          "coinbase_cdp",
-          "payai"
-        ],
-        "ok": true
-      }
-    ]
-  },
-  "cc89_seismic_marine": {
-    "applied_at": "2026-12-28T14:47:43.236680Z",
-    "before": {
-      "endpoints": 1563,
-      "verified": 1492
-    },
-    "added": [
-      "pw-agent-data-api:/api/v1/hazards/seismic?region=world&min_magnitude=4.5&hours=24",
-      "pw-agent-data-api:/api/v1/marine/conditions?region=north-atlantic&limit=12"
-    ],
-    "category": "Geo & Weather",
-    "probe_policy": "read-only GET, no payment headers, zero payments",
-    "probes": [
-      {
-        "path": "/api/v1/hazards/seismic?region=world&min_magnitude=4.5&hours=24",
-        "status": 402,
-        "latency_ms": 432,
-        "rails": 8,
-        "base_rail": "coinbase_cdp",
-        "amount": "20000",
-        "bazaar": true,
-        "advertised_rails": [
-          "coinbase_cdp",
-          "payai",
-          "xrpl_t54",
-          "stellar_oz"
-        ],
-        "serviceName": "Overload Studio Physical Data",
-        "tags": 5,
-        "description_len": 494,
-        "ok": true
-      },
-      {
-        "path": "/api/v1/marine/conditions?region=north-atlantic&limit=12",
-        "status": 402,
-        "latency_ms": 169,
-        "rails": 8,
-        "base_rail": "coinbase_cdp",
-        "amount": "30000",
-        "bazaar": true,
-        "advertised_rails": [
-          "coinbase_cdp",
-          "payai",
-          "xrpl_t54",
-          "stellar_oz"
-        ],
-        "serviceName": "Overload Studio Physical Data",
-        "tags": 5,
-        "description_len": 500,
-        "ok": true
-      }
-    ]
-  },
-  "cc90_91_signalcheck_internet_trust": {
-    "applied_at": "2026-12-28T14:56:04.068612Z",
-    "before": {
-      "endpoints": 1565,
-      "verified": 1494
-    },
-    "after": {
-      "endpoints": 1570,
-      "verified": 1499
-    },
-    "added": [
-      "os-agent-data-api:/api/v1/domain-intel?domain=example.com",
-      "os-agent-data-api:/api/v1/tls-check?domain=example.com",
-      "os-agent-data-api:/api/v1/ip-intel?ip=1.1.1.1",
-      "os-agent-data-api:/api/v1/url-check?url=https://x402search.com",
-      "signalcheck:/x402/v1/lookup"
-    ],
-    "category": "Developer & Infra",
-    "probe_policy": "read-only GET, no payment headers, zero payments",
-    "probes": [
-      {
-        "path": "/api/v1/domain-intel?domain=example.com",
-        "method": "GET",
-        "status": 402,
-        "latency_ms": 374,
-        "rails": 8,
-        "base_rail": "coinbase_cdp",
-        "amount": "20000",
-        "bazaar": true,
-        "advertised_rails": [
-          "coinbase_cdp",
-          "payai",
-          "xrpl_t54",
-          "stellar_oz"
-        ],
-        "serviceName": "Overload Studio Commerce API",
-        "ok": true
-      },
-      {
-        "path": "/api/v1/tls-check?domain=example.com",
-        "method": "GET",
-        "status": 402,
-        "latency_ms": 12173,
-        "rails": 8,
-        "base_rail": "coinbase_cdp",
-        "amount": "20000",
-        "bazaar": true,
-        "advertised_rails": [
-          "coinbase_cdp",
-          "payai",
-          "xrpl_t54",
-          "stellar_oz"
-        ],
-        "serviceName": "Overload Studio Commerce API",
-        "ok": true
-      },
-      {
-        "path": "/api/v1/ip-intel?ip=1.1.1.1",
-        "method": "GET",
-        "status": 402,
-        "latency_ms": 748,
-        "rails": 8,
-        "base_rail": "coinbase_cdp",
-        "amount": "20000",
-        "bazaar": true,
-        "advertised_rails": [
-          "coinbase_cdp",
-          "payai",
-          "xrpl_t54",
-          "stellar_oz"
-        ],
-        "serviceName": "Overload Studio Commerce API",
-        "ok": true
-      },
-      {
-        "path": "/api/v1/url-check?url=https://x402search.com",
-        "method": "GET",
-        "status": 402,
-        "latency_ms": 397,
-        "rails": 8,
-        "base_rail": "coinbase_cdp",
-        "amount": "20000",
-        "bazaar": true,
-        "advertised_rails": [
-          "coinbase_cdp",
-          "payai",
-          "xrpl_t54",
-          "stellar_oz"
-        ],
-        "serviceName": "Overload Studio Commerce API",
-        "ok": true
-      },
-      {
-        "path": "https://signalcheck.overloadstudio.ca/x402/v1/lookup",
-        "method": "GET",
-        "status": 402,
-        "latency_ms": 194,
-        "rails": 1,
-        "amount": "5000",
-        "bazaar": true,
-        "serviceName": "SignalCheck Basic Lookup",
-        "ok": true
-      }
-    ]
-  },
-  "cc94_water_agriculture": {
-    "applied_at": "2026-12-28T16:20:15.139317Z",
-    "before": {
-      "endpoints": 1570,
-      "verified": 1499
-    },
-    "after": {
-      "endpoints": 1572,
-      "verified": 1501
-    },
-    "added": [
-      "pw-agent-data-api:/api/v1/water/global?lat=41.88&lon=-93.62&country=USA",
-      "pw-agent-data-api:/api/v1/agriculture/global?lat=41.88&lon=-93.62&country=USA"
-    ],
-    "category": "Geo & Weather",
-    "probe_policy": "read-only GET, no payment headers, zero payments",
-    "probes": [
-      {
-        "path": "/api/v1/water/global?lat=41.88&lon=-93.62&country=USA",
-        "method": "GET",
-        "status": 402,
-        "latency_ms": 120,
-        "rails": 8,
-        "base_rail": "coinbase_cdp",
-        "amount": "30000",
-        "bazaar": true,
-        "advertised_rails": [
-          "coinbase_cdp",
-          "payai",
-          "xrpl_t54",
-          "stellar_oz"
-        ],
-        "serviceName": "Overload Studio Physical Data",
-        "tags": 5,
-        "description_len": 415,
-        "ok": true
-      },
-      {
-        "path": "/api/v1/agriculture/global?lat=41.88&lon=-93.62&country=USA",
-        "method": "GET",
-        "status": 402,
-        "latency_ms": 133,
-        "rails": 8,
-        "base_rail": "coinbase_cdp",
-        "amount": "30000",
-        "bazaar": true,
-        "advertised_rails": [
-          "coinbase_cdp",
-          "payai",
-          "xrpl_t54",
-          "stellar_oz"
-        ],
-        "serviceName": "Overload Studio Physical Data",
-        "tags": 5,
-        "description_len": 446,
-        "ok": true
-      }
-    ]
-  },
-  "cc95_space_orbital": {
-    "applied_at": "2026-12-28T20:14:24.942469Z",
-    "before": {
-      "endpoints": 1572,
-      "verified": 1501
-    },
-    "after": {
-      "endpoints": 1573,
-      "verified": 1502
-    },
-    "added": [
-      "pw-agent-data-api:/api/v1/space/global?catnr=25544"
-    ],
-    "category": "Geo & Weather",
-    "probe_policy": "read-only GET, no payment headers, zero payments",
-    "probes": [
-      {
-        "path": "/api/v1/space/global?catnr=25544",
-        "method": "GET",
-        "status": 402,
-        "latency_ms": 24143,
-        "rails": 8,
-        "amount": "30000",
-        "bazaar": true,
-        "serviceName": "Overload Studio Physical Data",
-        "tags": 5,
-        "description_len": 476,
-        "ok": true
-      }
-    ]
-  },
-  "cc96_stellar_rwa_trust": {
-    "applied_at": "2026-12-28T20:31:07.810304Z",
-    "before": {
-      "endpoints": 1573,
-      "verified": 1502
-    },
-    "after": {
-      "endpoints": 1574,
-      "verified": 1503
-    },
-    "added": [
-      "os-agent-data-api:/api/v1/stellar/rwa-trust?preset=benji"
-    ],
-    "category": "Finance & Markets",
-    "probe_policy": "read-only GET, no payment headers, zero payments",
-    "probes": [
-      {
-        "path": "/api/v1/stellar/rwa-trust?preset=benji",
-        "method": "GET",
-        "status": 402,
-        "latency_ms": 603,
-        "rails": 8,
-        "amounts": [
-          "0.02",
-          "20000",
-          "200000",
-          "20000000000000000"
-        ],
-        "bazaar": true,
-        "serviceName": "Overload Studio Commerce API",
-        "tags": [
-          "stellar",
-          "rwa",
-          "issuer",
-          "trust",
-          "stablecoin"
-        ],
-        "description_len": 313,
-        "ok": true
-      }
-    ]
-  },
-  "cc97_demographics": {
-    "applied_at": "2026-12-28T21:15:43.323321Z",
-    "before": {
-      "endpoints": 1574,
-      "verified": 1503
-    },
-    "after": {
-      "endpoints": 1575,
-      "verified": 1504
-    },
-    "added": [
-      "pw-agent-data-api:/api/v1/demographics/global?country=CAN"
-    ],
-    "category": "Geo & Weather",
-    "probe_policy": "read-only GET, no payment headers, zero payments",
-    "probes": [
-      {
-        "path": "/api/v1/demographics/global?country=CAN",
-        "method": "GET",
-        "status": 402,
-        "latency_ms": 96,
-        "rails": 8,
-        "amounts": [
-          "0.03",
-          "30000",
-          "300000",
-          "30000000000000000"
-        ],
-        "bazaar": true,
-        "serviceName": "Overload Studio Physical Data",
-        "tags": 5,
-        "description_len": 480,
-        "ok": true
-      }
-    ]
-  },
-  "cc98_food_chain": {
-    "applied_at": "2026-12-28T21:27:22.006070Z",
-    "before": {
-      "endpoints": 1575,
-      "verified": 1504
-    },
-    "after": {
-      "endpoints": 1576,
-      "verified": 1505
-    },
-    "added": [
-      "os-agent-data-api:/api/v1/food/global?barcode=3017620422003"
-    ],
-    "category": "Public & Gov Data",
-    "probe_policy": "read-only GET, no payment headers, zero payments",
-    "probes": [
-      {
-        "path": "/api/v1/food/global?barcode=3017620422003",
-        "method": "GET",
-        "status": 402,
-        "latency_ms": 572,
-        "rails": 8,
-        "amounts": [
-          "0.02",
-          "20000",
-          "200000",
-          "20000000000000000"
-        ],
-        "bazaar": true,
-        "serviceName": "Overload Studio Commerce API",
-        "tags": [
-          "food",
-          "nutrition",
-          "allergens",
-          "commodities",
-          "recalls"
-        ],
-        "description_len": 397,
-        "ok": true
-      }
-    ]
-  },
-  "cc100_mining": {
-    "applied_at": "2026-12-28T21:44:47.672265Z",
-    "before": {
-      "endpoints": 1576,
-      "verified": 1505
-    },
-    "after": {
-      "endpoints": 1577,
-      "verified": 1506
-    },
-    "added": [
-      "os-agent-data-api:/api/v1/mining/global?mineral=gold&country=CHN"
-    ],
-    "category": "Geo & Weather",
-    "probe_policy": "read-only GET, no payment headers, zero payments",
-    "probes": [
-      {
-        "path": "/api/v1/mining/global?mineral=gold&country=CHN",
-        "method": "GET",
-        "status": 402,
-        "latency_ms": 2619,
-        "rails": 8,
-        "amounts": [
-          "0.03",
-          "30000",
-          "300000",
-          "30000000000000000"
-        ],
-        "bazaar": true,
-        "serviceName": "Overload Studio Commerce API",
-        "tags": [
-          "mining",
-          "critical-minerals",
-          "commodities",
-          "rwa",
-          "gold"
-        ],
-        "description_len": 434,
-        "ok": true
-      }
-    ]
-  },
-  "cc101_crypto_safety": {
-    "applied_at": "2026-12-28T21:53:31.168729Z",
-    "before": {
-      "endpoints": 1577,
-      "verified": 1506
-    },
-    "after": {
-      "endpoints": 1580,
-      "verified": 1509
-    },
-    "added": [
-      "os-agent-data-api:/api/v1/crypto/stablecoin-health?symbol=USDC",
-      "os-agent-data-api:/api/v1/crypto/protocol-risk?protocol=aave",
-      "os-agent-data-api:/api/v1/crypto/gas-oracle"
-    ],
-    "category": "Finance & Markets",
-    "probe_policy": "read-only GET, no payment headers, zero payments",
-    "probes": [
-      {
-        "path": "/api/v1/crypto/stablecoin-health?symbol=USDC",
-        "method": "GET",
-        "status": 402,
-        "latency_ms": 155,
-        "rails": 8,
-        "amounts": [
-          "20000",
-          "20000",
-          "20000",
-          "20000",
-          "20000",
-          "20000000000000000",
-          "0.02",
-          "200000"
-        ],
-        "bazaar": true,
-        "serviceName": "Overload Studio Commerce API",
-        "tags": [
-          "stablecoin",
-          "peg",
-          "usdc",
-          "risk",
-          "crypto-safety"
-        ],
-        "description_len": 373,
-        "ok": true
-      },
-      {
-        "path": "/api/v1/crypto/protocol-risk?protocol=aave",
-        "method": "GET",
-        "status": 402,
-        "latency_ms": 446,
-        "rails": 8,
-        "amounts": [
-          "20000",
-          "20000",
-          "20000",
-          "20000",
-          "20000",
-          "20000000000000000",
-          "0.02",
-          "200000"
-        ],
-        "bazaar": true,
-        "serviceName": "Overload Studio Commerce API",
-        "tags": [
-          "defi",
-          "protocol-risk",
-          "exploits",
-          "tvl",
-          "crypto-safety"
-        ],
-        "description_len": 415,
-        "ok": true
-      },
-      {
-        "path": "/api/v1/crypto/gas-oracle",
-        "method": "GET",
-        "status": 402,
-        "latency_ms": 2238,
-        "rails": 8,
-        "amounts": [
-          "10000",
-          "10000",
-          "10000",
-          "10000",
-          "10000",
-          "10000000000000000",
-          "0.01",
-          "100000"
-        ],
-        "bazaar": true,
-        "serviceName": "Overload Studio Commerce API",
-        "tags": [
-          "gas",
-          "fees",
-          "multi-rail",
-          "congestion",
-          "crypto-safety"
-        ],
-        "description_len": 339,
-        "ok": true
-      }
-    ]
-  },
-  "cc99_housing": {
-    "applied_at": "2026-12-28T22:01:16.843296Z",
-    "before": {
-      "endpoints": 1580,
-      "verified": 1509
-    },
-    "after": {
-      "endpoints": 1581,
-      "verified": 1510
-    },
-    "added": [
-      "pw-agent-data-api:/api/v1/housing/global?country=USA"
-    ],
-    "category": "Geo & Weather",
-    "probe_policy": "read-only GET, no payment headers, zero payments",
-    "custom_domain_alias": "https://pw.overloadstudio.ca/api/v1/housing/global",
-    "probes": [
-      {
-        "path": "/api/v1/housing/global?country=USA",
-        "method": "GET",
-        "status": 402,
-        "latency_ms": 153,
-        "rails": 8,
-        "amounts": [
-          "30000",
-          "30000",
-          "30000",
-          "30000",
-          "30000",
-          "30000000000000000",
-          "0.03",
-          "300000"
-        ],
-        "bazaar": true,
-        "serviceName": "Overload Studio Physical Data",
-        "tags": [
-          "housing",
-          "real-estate",
-          "property-prices",
-          "rent",
-          "affordability"
-        ],
-        "description_len": 485,
-        "ok": true
-      }
-    ]
-  },
-  "cc102_pqc_readiness": {
-    "applied_at": "2026-12-29T15:20:20.404332Z",
-    "before": {
-      "endpoints": 1581,
-      "verified": 1510
-    },
-    "after": {
-      "endpoints": 1582,
-      "verified": 1511
-    },
-    "added": [
-      "os-agent-data-api:/api/v1/pqc/readiness?chain=stellar"
-    ],
-    "category": "Finance & Markets",
-    "probe_policy": "read-only GET, no payment headers, zero payments",
-    "probes": [
-      {
-        "path": "/api/v1/pqc/readiness?chain=stellar",
-        "method": "GET",
-        "status": 402,
-        "latency_ms": 185,
-        "rails": 8,
-        "amounts": [
-          "20000",
-          "20000",
-          "20000",
-          "20000",
-          "20000",
-          "20000000000000000",
-          "0.02",
-          "200000"
-        ],
-        "bazaar": true,
-        "serviceName": "Overload Studio Commerce API",
-        "tags": [
-          "post-quantum",
-          "pqc",
-          "wallet-risk",
-          "stellar",
-          "quantum-readiness"
-        ],
-        "description_len": 450,
-        "ok": true
-      }
-    ]
-  },
-  "cc105_pqc_tls_check": {
-    "applied_at": "2026-12-29T15:58:15.959490Z",
-    "before": {
-      "endpoints": 1582,
-      "verified": 1511
-    },
-    "after": {
-      "endpoints": 1583,
-      "verified": 1512
-    },
-    "added": [
-      "os-agent-data-api:/api/v1/pqc/tls-check?host=cloudflare.com"
-    ],
-    "category": "Finance & Markets",
-    "probe_policy": "read-only GET, no payment headers, zero payments",
-    "probes": [
-      {
-        "path": "/api/v1/pqc/tls-check?host=cloudflare.com",
-        "method": "GET",
-        "status": 402,
-        "rails": 8,
-        "bazaar": true,
-        "serviceName": "Overload Studio Commerce API",
-        "tags": [
-          "post-quantum",
-          "tls",
-          "ml-kem",
-          "cnsa-2.0",
-          "pqc"
-        ],
-        "description_len": 314,
-        "ok": true
-      }
-    ]
-  },
-  "cc110_global_institutional_safety_pack": {
-    "applied_at": "2026-12-29T23:02:17.724351Z",
-    "before": {
-      "endpoints": 1583,
-      "verified": 1512
-    },
-    "after": {
-      "endpoints": 1587,
-      "verified": 1516
-    },
-    "added": [
-      "os-agent-data-api:/api/v1/corporate/filings?ticker=NVDA",
-      "os-agent-data-api:/api/v1/pharma/safety?query=semaglutide",
-      "pw-agent-data-api:/api/v1/vehicles/recalls?make=FORD&model=F-150&year=2024",
-      "pw-agent-data-api:/api/v1/un/global-intel?country=global"
-    ],
-    "probe_policy": "read-only GET, no payment headers, zero payments",
-    "probes": [
-      {
-        "path": "/api/v1/corporate/filings?ticker=NVDA",
-        "method": "GET",
-        "status": 402,
-        "rails": 8,
-        "bazaar": true,
-        "serviceName": "Overload Studio Commerce API",
-        "tags": [
-          "sec",
-          "edgar",
-          "corporate-filings",
-          "insider-trading",
-          "reserves"
-        ],
-        "description_len": 492,
-        "solana_feePayer": "CjNFTjvBhbJJd2B5ePPMHRLx1ELZpa8dwQgGL727eKww",
-        "ok": true
-      },
-      {
-        "path": "/api/v1/pharma/safety?query=semaglutide",
-        "method": "GET",
-        "status": 402,
-        "rails": 8,
-        "bazaar": true,
-        "serviceName": "Overload Studio Commerce API",
-        "tags": [
-          "clinical-trials",
-          "fda-recalls",
-          "drug-shortages",
-          "health-canada",
-          "pharma"
-        ],
-        "description_len": 496,
-        "solana_feePayer": "CjNFTjvBhbJJd2B5ePPMHRLx1ELZpa8dwQgGL727eKww",
-        "ok": true
-      },
-      {
-        "path": "/api/v1/vehicles/recalls?make=FORD&model=F-150&year=2024",
-        "method": "GET",
-        "status": 402,
-        "rails": 8,
-        "bazaar": true,
-        "serviceName": "Overload Studio Physical Data",
-        "tags": [
-          "vehicle-recalls",
-          "trucks",
-          "nhtsa",
-          "transport-canada",
-          "safety-ratings"
-        ],
-        "description_len": 497,
-        "solana_feePayer": "CjNFTjvBhbJJd2B5ePPMHRLx1ELZpa8dwQgGL727eKww",
-        "ok": true
-      },
-      {
-        "path": "/api/v1/un/global-intel?country=global",
-        "method": "GET",
-        "status": 402,
-        "rails": 8,
-        "bazaar": true,
-        "serviceName": "Overload Studio Physical Data",
-        "tags": [
-          "united-nations",
-          "humanitarian",
-          "displacement",
-          "global-health",
-          "macro"
-        ],
-        "description_len": 493,
-        "solana_feePayer": "CjNFTjvBhbJJd2B5ePPMHRLx1ELZpa8dwQgGL727eKww",
-        "ok": true
-      }
-    ]
-  },
-  "cc111_cross_border_payments_bullion_pack": {
-    "applied_at": "2026-12-30T15:30:38.033536Z",
-    "before": {
-      "endpoints": 1587,
-      "verified": 1516
-    },
-    "after": {
-      "endpoints": 1590,
-      "verified": 1519
-    },
-    "added": [
-      "os-agent-data-api:/api/v1/payments/iso20022-validate?iban=DE89370400440532013000&bic=DEUTDEFF&currency=EUR",
-      "pw-agent-data-api:/api/v1/central-banks/global?country=CAN",
-      "pw-agent-data-api:/api/v1/reserves/bullion?country=USA"
-    ],
-    "probe_policy": "read-only GET, no payment headers, zero payments",
-    "probes": [
-      {
-        "path": "/api/v1/payments/iso20022-validate?iban=DE89370400440532013000&bic=DEUTDEFF&currency=EUR",
-        "method": "GET",
-        "status": 402,
-        "rails": 8,
-        "bazaar": true,
-        "serviceName": "Overload Studio Commerce API",
-        "tags": [
-          "iso-20022",
-          "iban",
-          "bic-swift",
-          "lei",
-          "fednow"
-        ],
-        "description_len": 493,
-        "solana_feePayer": "CjNFTjvBhbJJd2B5ePPMHRLx1ELZpa8dwQgGL727eKww",
-        "ok": true
-      },
-      {
-        "path": "/api/v1/central-banks/global?country=CAN",
-        "method": "GET",
-        "status": 402,
-        "rails": 8,
-        "bazaar": true,
-        "serviceName": "Overload Studio Physical Data",
-        "tags": [
-          "central-banks",
-          "policy-rates",
-          "fx-rates",
-          "bis",
-          "remittances"
-        ],
-        "description_len": 494,
-        "solana_feePayer": "CjNFTjvBhbJJd2B5ePPMHRLx1ELZpa8dwQgGL727eKww",
-        "ok": true
-      },
-      {
-        "path": "/api/v1/reserves/bullion?country=USA",
-        "method": "GET",
-        "status": 402,
-        "rails": 8,
-        "bazaar": true,
-        "serviceName": "Overload Studio Physical Data",
-        "tags": [
-          "currency-circulation",
-          "gold-reserves",
-          "central-bank-reserves",
-          "usgs",
-          "precious-metals"
-        ],
-        "description_len": 496,
-        "solana_feePayer": "CjNFTjvBhbJJd2B5ePPMHRLx1ELZpa8dwQgGL727eKww",
-        "ok": true
-      }
-    ]
+  "previous_snapshot_at": "2026-12-24T21:50:48.393Z",
+  "id_aliases": {
+    "jlhq-agent-api:/api/v1/permits?city=toronto-on&trade=plumbing": "jlhq-agent-api:/api/v1/permits?city=minneapolis-mn&trade=plumbing",
+    "jlhq-agent-api:/api/v1/permits?city=boulder-co&trade=demolition-permit": "jlhq-agent-api:/api/v1/permits?city=minneapolis-mn&trade=plumbing",
+    "jlhq-agent-api:/api/v1/market-summary?city=east-baton-rouge-parish-la": "jlhq-agent-api:/api/v1/market-summary?city=new-orleans-la",
+    "jlhq-agent-api:/api/v1/deposit-limits?region=ON": "jlhq-agent-api:/api/v1/deposit-limits?region=CA"
   }
 }
